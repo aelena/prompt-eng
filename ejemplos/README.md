@@ -6,24 +6,111 @@ Cada ejemplo sigue la misma estructura: objetivo, prompts, qué observar y varia
 
 ## Índice
 
-| Dominio | Ejemplo | Técnicas | Nivel |
-|---|---|---|---|
-| Redacción | [Resumen de un libro](redaccion/resumen-de-libro.md) | Anatomía, seguimiento, system prompt | Inicial |
-| Redacción | [Mensaje de error de impresión](redaccion/mensaje-de-error.md) | Condicionar la respuesta, rol | Inicial |
-| Redacción | [Explicar según la audiencia](redaccion/explicar-segun-audiencia.md) | Audiencia, cuantificar | Inicial |
-| Marketing | [Descripciones de producto en lote](marketing/descripciones-de-producto.md) | Batch, audiencia, restricciones | Inicial |
-| Marketing | [Eslogan y declaración de misión](marketing/eslogan-y-mision.md) | System prompt, comparar modelos | Inicial |
-| Marketing | [Estrategia de contenidos](marketing/estrategia-de-contenidos.md) | Prompt largo multitécnica | Intermedio |
-| Negocio | [Investigación de un sector](negocio/investigacion-de-mercado.md) | System prompt, rol | Inicial |
-| Negocio | [De un informe a un plan de negocio](negocio/consultora-chaining.md) | Chaining, documentos, DAFO | Intermedio |
-| RR. HH. | [Conflicto en el equipo](rrhh/conflicto-en-el-equipo.md) | Contexto, rol | Inicial |
-| RR. HH. | [Asistente para ofertas de empleo](rrhh/asistente-ofertas-empleo.md) | Asistente personalizado, plantilla | Intermedio |
-| Producto | [Brainstorming de producto](producto/brainstorming-de-producto.md) | Prompting suave, contexto del problema | Inicial |
-| Producto | [Escenarios de prueba para un e-commerce](producto/escenarios-de-prueba.md) | Rol, ejemplos, casos extremos | Intermedio |
-| Atención al cliente | [Responder a una reseña negativa](atencion-al-cliente/resena-negativa.md) | Rol, contexto, objetivo doble | Inicial |
-| Clasificación | [Ironía, sarcasmo y proverbios](clasificacion-y-extraccion/ironia-sarcasmo-proverbios.md) | Few-shot, batch | Inicial |
-| Clasificación | [Sentimiento de reseñas](clasificacion-y-extraccion/sentimiento-de-resenas.md) | Self-consistency, salida JSON | Intermedio |
-| Parámetros | [Keynote con los parámetros al extremo](parametros/keynote-con-parametros.md) | Temperature, top_p, penalizaciones | Intermedio |
+### Redacción
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Resumen de un libro](redaccion/resumen-de-libro.md) | Anatomía, seguimiento, system prompt | Inicial |
+| [Mensaje de error de impresión](redaccion/mensaje-de-error.md) | Condicionar la respuesta, rol | Inicial |
+| [Explicar según la audiencia](redaccion/explicar-segun-audiencia.md) | Audiencia, cuantificar | Inicial |
+
+### Marketing
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Descripciones de producto en lote](marketing/descripciones-de-producto.md) | Batch, audiencia, restricciones | Inicial |
+| [Eslogan y declaración de misión](marketing/eslogan-y-mision.md) | System prompt, comparar modelos | Inicial |
+| [Estrategia de contenidos](marketing/estrategia-de-contenidos.md) | Prompt largo multitécnica | Intermedio |
+
+### Ventas
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Correo de prospección personalizado](ventas/correo-de-prospeccion.md) | One-shot de estilo, palabras prohibidas | Inicial |
+| [Entrenar objeciones con un cliente simulado](ventas/entrenar-objeciones.md) | Persona, juego de rol | Inicial |
+| [Preparar una reunión con una cuenta](ventas/preparar-reunion-con-cuenta.md) | Búsqueda web, plantilla de briefing | Intermedio |
+| [Resumen de llamada para el CRM](ventas/resumen-de-llamada-a-crm.md) | Salida estructurada, extracción | Intermedio |
+
+### Finanzas
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Análisis de desviaciones presupuestarias](finanzas/analisis-de-desviaciones.md) | Datos delimitados, no suponer causas | Intermedio |
+| [Extracción de datos de facturas](finanzas/extraccion-de-facturas.md) | Salida estructurada, nulos, comprobaciones | Intermedio |
+| [Revisión de hipótesis de un plan de negocio](finanzas/revision-de-plan-de-negocio.md) | Reflection con rúbrica, rol crítico | Intermedio |
+
+### Legal y cumplimiento
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Revisión de un contrato](legal/revision-de-contrato.md) | Citar antes de valorar, lista de comprobación | Intermedio |
+| [Comparar versiones de un contrato](legal/comparar-versiones-de-contrato.md) | Chaining, documentos etiquetados | Intermedio |
+| [Resumen normativo para no juristas](legal/resumen-normativo.md) | Fuente proporcionada, chain of verification | Intermedio |
+
+### Estrategia y negocio
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Investigación de un sector](negocio/investigacion-de-mercado.md) | System prompt, rol | Inicial |
+| [Pre-mortem de un proyecto](negocio/pre-mortem.md) | Cambio de perspectiva, abogado del diablo | Inicial |
+| [De un informe a un plan de negocio](negocio/consultora-chaining.md) | Chaining, documentos, DAFO | Intermedio |
+| [Análisis de escenarios](negocio/analisis-de-escenarios.md) | Tree of thought | Intermedio |
+| [Nota para el consejo a partir de varios documentos](negocio/memo-para-el-consejo.md) | Contexto largo, citas a la fuente | Avanzado |
+
+### Operaciones
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Redactar un procedimiento](operaciones/redactar-procedimiento.md) | Interacción invertida, plantilla | Inicial |
+| [Análisis de causa raíz de una incidencia](operaciones/analisis-de-incidencia.md) | 5 porqués, hechos frente a hipótesis | Intermedio |
+| [Evaluación de proveedores](operaciones/evaluacion-de-proveedores.md) | Matriz ponderada, sensibilidad | Intermedio |
+
+### RR. HH.
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Conflicto en el equipo](rrhh/conflicto-en-el-equipo.md) | Contexto, rol | Inicial |
+| [Revisión de sesgos en una oferta](rrhh/revision-de-sesgos-en-oferta.md) | Reflection con rúbrica | Inicial |
+| [Feedback de desempeño](rrhh/feedback-de-desempeno.md) | Tono, estructura, no inventar | Inicial |
+| [Asistente para ofertas de empleo](rrhh/asistente-ofertas-empleo.md) | Asistente personalizado, plantilla | Intermedio |
+| [Guía de entrevista estructurada](rrhh/guia-de-entrevista.md) | Plantilla, rúbricas | Intermedio |
+
+### Producto
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Brainstorming de producto](producto/brainstorming-de-producto.md) | Prompting suave, contexto del problema | Inicial |
+| [Escenarios de prueba para un e-commerce](producto/escenarios-de-prueba.md) | Rol, ejemplos, casos extremos | Intermedio |
+
+### Atención al cliente
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Responder a una reseña negativa](atencion-al-cliente/resena-negativa.md) | Rol, contexto, objetivo doble | Inicial |
+| [Triaje de tickets de soporte](atencion-al-cliente/triaje-de-tickets.md) | Few-shot, JSON, lote | Intermedio |
+| [Artículo de base de conocimiento](atencion-al-cliente/articulo-base-de-conocimiento.md) | Síntesis de fuentes, anonimización | Intermedio |
+| [System prompt de un chatbot](atencion-al-cliente/system-prompt-chatbot.md) | Ámbito, escalado, pruebas de robustez | Avanzado |
+
+### Datos e IT
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [De una pregunta de negocio a SQL](datos-y-it/consulta-sql.md) | Esquema como contexto, suposiciones | Intermedio |
+| [Instrucciones para un agente de código](datos-y-it/instrucciones-para-agente-de-codigo.md) | AGENTS.md, explicar el porqué, límites | Avanzado |
+| [Conjunto de evaluación para un chatbot](datos-y-it/conjunto-de-evaluacion.md) | Casos de prueba, LLM como evaluador | Avanzado |
+
+### Clasificación y extracción
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Ironía, sarcasmo y proverbios](clasificacion-y-extraccion/ironia-sarcasmo-proverbios.md) | Few-shot, batch | Inicial |
+| [Sentimiento de reseñas](clasificacion-y-extraccion/sentimiento-de-resenas.md) | Self-consistency, salida JSON | Intermedio |
+
+### Parámetros
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Keynote con los parámetros al extremo](parametros/keynote-con-parametros.md) | Temperature, top_p, penalizaciones | Intermedio |
 
 Más prompts de ejemplo dentro de la propia guía:
 

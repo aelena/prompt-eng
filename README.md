@@ -57,7 +57,7 @@ No hace falta saber programar para seguir casi toda la guía.
 
 ### [Ejemplos](ejemplos/)
 
-Dieciséis prompts completos organizados por dominio (redacción, marketing, negocio, RR. HH., producto, atención al cliente, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
+Cuarenta y un prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
 
 ### [Referencias](referencias.md)
 
@@ -112,24 +112,54 @@ prompt-eng/
     ├── README.md                           Índice de ejemplos
     ├── _plantilla.md                       Plantilla para añadir ejemplos
     ├── redaccion/
-    │   ├── resumen-de-libro.md
+    │   ├── explicar-segun-audiencia.md
     │   ├── mensaje-de-error.md
-    │   └── explicar-segun-audiencia.md
+    │   └── resumen-de-libro.md
     ├── marketing/
     │   ├── descripciones-de-producto.md
     │   ├── eslogan-y-mision.md
     │   └── estrategia-de-contenidos.md
+    ├── ventas/
+    │   ├── correo-de-prospeccion.md
+    │   ├── entrenar-objeciones.md
+    │   ├── preparar-reunion-con-cuenta.md
+    │   └── resumen-de-llamada-a-crm.md
+    ├── finanzas/
+    │   ├── analisis-de-desviaciones.md
+    │   ├── extraccion-de-facturas.md
+    │   └── revision-de-plan-de-negocio.md
+    ├── legal/
+    │   ├── comparar-versiones-de-contrato.md
+    │   ├── resumen-normativo.md
+    │   └── revision-de-contrato.md
     ├── negocio/
+    │   ├── analisis-de-escenarios.md
+    │   ├── consultora-chaining.md
     │   ├── investigacion-de-mercado.md
-    │   └── consultora-chaining.md
+    │   ├── memo-para-el-consejo.md
+    │   └── pre-mortem.md
+    ├── operaciones/
+    │   ├── analisis-de-incidencia.md
+    │   ├── evaluacion-de-proveedores.md
+    │   └── redactar-procedimiento.md
     ├── rrhh/
+    │   ├── asistente-ofertas-empleo.md
     │   ├── conflicto-en-el-equipo.md
-    │   └── asistente-ofertas-empleo.md
+    │   ├── feedback-de-desempeno.md
+    │   ├── guia-de-entrevista.md
+    │   └── revision-de-sesgos-en-oferta.md
     ├── producto/
     │   ├── brainstorming-de-producto.md
     │   └── escenarios-de-prueba.md
     ├── atencion-al-cliente/
-    │   └── resena-negativa.md
+    │   ├── articulo-base-de-conocimiento.md
+    │   ├── resena-negativa.md
+    │   ├── system-prompt-chatbot.md
+    │   └── triaje-de-tickets.md
+    ├── datos-y-it/
+    │   ├── conjunto-de-evaluacion.md
+    │   ├── consulta-sql.md
+    │   └── instrucciones-para-agente-de-codigo.md
     ├── clasificacion-y-extraccion/
     │   ├── ironia-sarcasmo-proverbios.md
     │   └── sentimiento-de-resenas.md
