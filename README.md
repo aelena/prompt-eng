@@ -73,6 +73,7 @@ prompt-eng/
 ├── README.md
 ├── ROADMAP.md                              Hoja de ruta y pendientes
 ├── referencias.md                          Guías, artículos y herramientas
+├── skill/prompt-engineering/SKILL.md       La guía destilada como skill para agentes
 ├── mkdocs.yml                              Configuración de la web
 ├── scripts/
 │   ├── web.py                              Prepara y construye la web
@@ -202,6 +203,12 @@ Prueba el mismo prompt en dos o tres modelos distintos y guarda las respuestas. 
 ## Estado
 
 Versión 0.1. Primera versión completa en castellano. Próximos pasos: edición en inglés, más ejemplos por dominio y una revisión a fondo del estado del arte (modelos razonadores, context engineering, evaluación de prompts, prompting para agentes). Ver la [hoja de ruta](ROADMAP.md).
+
+## Skill para agentes
+
+[`skill/prompt-engineering/SKILL.md`](skill/prompt-engineering/SKILL.md) destila la guía en reglas para un agente que escribe, revisa o depura prompts: modo de trabajo, anatomía, system prompts por capas, cuándo usar cada técnica, salida estructurada, qué resuelve el prompt y qué el código, diagnóstico, antipatrones, lista previa y cómo probar. Para el detalle enlaza a la web.
+
+Sigue el formato abierto de Agent Skills. Para usarla con Claude Code, copia la carpeta `skill/prompt-engineering/` a `~/.claude/skills/` (para todos tus proyectos) o a `.claude/skills/` dentro de un proyecto. Otros agentes compatibles con skills la cargan de la misma forma desde su carpeta de skills.
 
 ## Web
 

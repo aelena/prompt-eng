@@ -69,7 +69,7 @@ def copiar() -> None:
     DOCS.mkdir(exist_ok=True)
     for nombre in FICHEROS_RAIZ:
         shutil.copy2(RAIZ / nombre, DOCS / nombre)
-    for carpeta in SECCIONES + ["ejemplos"]:
+    for carpeta in SECCIONES + ["ejemplos", "skill"]:
         shutil.copytree(RAIZ / carpeta, DOCS / carpeta, dirs_exist_ok=True)
 
     for destino in sorted(DOCS.rglob("*"), reverse=True):
@@ -102,6 +102,7 @@ def navegacion() -> list[str]:
         nav.append(f"    - {comillas(nombre)}:")
         nav += [entrada(p, 6) for p in capitulos(carpeta)]
 
+    nav.append(f"  - {comillas('Skill para agentes')}: skill/prompt-engineering/SKILL.md")
     nav.append(entrada(RAIZ / "referencias.md", 2))
     nav.append(entrada(RAIZ / "ROADMAP.md", 2))
     return nav
