@@ -1,14 +1,14 @@
 # Prompt Engineering
 
 <!-- badges-start -->
-[![Web](https://img.shields.io/github/actions/workflow/status/aelena/prompt-eng/web.yml?branch=main&label=web&style=flat)](https://github.com/aelena/prompt-eng/actions/workflows/web.yml) [![Leer online](https://img.shields.io/badge/leer%20online-aelena.com%2Fprompt--eng-526CFE?style=flat&logo=materialformkdocs&logoColor=white)](https://aelena.com/prompt-eng/) [![Skill](https://img.shields.io/badge/agent%20skill-SKILL.md-D97757?style=flat&logo=claude&logoColor=white)](skill/prompt-engineering/SKILL.md) [![Idioma](https://img.shields.io/badge/idioma-castellano-C60B1E?style=flat)](#convenciones) [![Último commit](https://img.shields.io/github/last-commit/aelena/prompt-eng?style=flat&label=%C3%BAltimo%20cambio)](https://github.com/aelena/prompt-eng/commits/main)
+[![Web](https://img.shields.io/github/actions/workflow/status/aelena/prompt-eng/web.yml?branch=main&label=web&style=flat)](https://github.com/aelena/prompt-eng/actions/workflows/web.yml) [![Leer online](https://img.shields.io/badge/leer%20online-aelena.com%2Fprompt--eng-526CFE?style=flat&logo=materialformkdocs&logoColor=white)](https://aelena.com/prompt-eng/) [![PDF](https://img.shields.io/badge/PDF-descargar-B30B00?style=flat&logo=adobeacrobatreader&logoColor=white)](https://aelena.com/prompt-eng/descargas/prompt-engineering.pdf) [![Skill](https://img.shields.io/badge/agent%20skill-SKILL.md-D97757?style=flat&logo=claude&logoColor=white)](skill/prompt-engineering/SKILL.md) [![Idioma](https://img.shields.io/badge/idioma-castellano-C60B1E?style=flat)](#convenciones) [![Último commit](https://img.shields.io/github/last-commit/aelena/prompt-eng?style=flat&label=%C3%BAltimo%20cambio)](https://github.com/aelena/prompt-eng/commits/main)
 <!-- badges-end -->
 
 **Guía práctica de prompt engineering en castellano: fundamentos, técnicas, patrones, riesgos y una colección de prompts de ejemplo listos para probar.**
 
 > Prompt engineering es el arte de comunicarse con un modelo de lenguaje generativo.
 
-También se puede leer como web, con buscador: <https://aelena.com/prompt-eng/>.
+También se puede leer como web, con buscador: <https://aelena.com/prompt-eng/>, y descargar en [PDF](https://aelena.com/prompt-eng/descargas/prompt-engineering.pdf) para leerla sin conexión o imprimirla.
 
 Esta guía nace del material de un curso de IA generativa y lo amplía con lo que hoy se considera buena práctica para trabajar con modelos de lenguaje, tanto desde un chat (ChatGPT, Claude, Gemini, Mistral...) como desde una API.
 
@@ -94,8 +94,9 @@ prompt-eng/
 ├── mkdocs.yml                              Configuración de la web
 ├── scripts/
 │   ├── web.py                              Prepara y construye la web
+│   ├── pdf.py                              Genera la guía en PDF
 │   └── requirements-web.txt
-├── .github/workflows/web.yml               Publica la web en GitHub Pages
+├── .github/workflows/web.yml               Publica la web y el PDF en GitHub Pages
 │
 ├── 01-fundamentos/
 │   ├── README.md
@@ -237,7 +238,7 @@ Prueba el mismo prompt en dos o tres modelos distintos y guarda las respuestas. 
 
 ## Estado
 
-Versión 0.3. Guía completa en castellano, con una sección avanzada sobre modelos razonadores, context engineering, agentes, evaluación y modelos multimodales, y cuatro notebooks ejecutables. Próximos pasos: más dominios, edición en PDF y edición en inglés. Ver la [hoja de ruta](ROADMAP.md).
+Versión 0.3. Guía completa en castellano, con una sección avanzada sobre modelos razonadores, context engineering, agentes, evaluación y modelos multimodales, y cuatro notebooks ejecutables. También en PDF. Próximos pasos: más dominios y edición en inglés. Ver la [hoja de ruta](ROADMAP.md).
 
 ## Skill para agentes
 
@@ -254,6 +255,17 @@ Para verla en local:
 ```bash
 pip install -r scripts/requirements-web.txt
 python scripts/web.py serve
+```
+
+## PDF
+
+El mismo workflow genera la guía en PDF y la publica con la web, así que siempre coinciden. `scripts/pdf.py` junta los capítulos, los ejemplos, la página de notebooks y las referencias en el orden de la web, convierte los enlaces internos en enlaces dentro del PDF y lo compone con [Pandoc](https://pandoc.org) y [Typst](https://typst.app), ambos instalados con pip. Los diagramas aparecen como código Mermaid con un enlace a su versión dibujada en la web.
+
+Para generarlo en local (queda en `descargas/`, que no se sube al repositorio):
+
+```bash
+pip install -r scripts/requirements-web.txt
+python scripts/pdf.py
 ```
 
 ## Convenciones

@@ -78,6 +78,11 @@ def copiar() -> None:
         shutil.copy2(RAIZ / nombre, DOCS / nombre)
     for carpeta in SECCIONES + ["ejemplos", "notebooks", "skill"]:
         shutil.copytree(RAIZ / carpeta, DOCS / carpeta, dirs_exist_ok=True)
+    # El PDF, si se ha generado antes con scripts/pdf.py.
+    pdf = RAIZ / "descargas" / "prompt-engineering.pdf"
+    if pdf.exists():
+        (DOCS / "descargas").mkdir(exist_ok=True)
+        shutil.copy2(pdf, DOCS / "descargas" / pdf.name)
 
     for destino in sorted(DOCS.rglob("*"), reverse=True):
         origen = RAIZ / destino.relative_to(DOCS)

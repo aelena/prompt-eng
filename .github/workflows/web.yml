@@ -23,6 +23,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r scripts/requirements-web.txt
+      - name: Generar el PDF
+        run: python scripts/pdf.py
       - run: python scripts/web.py build --strict
         env:
           NO_MKDOCS_2_WARNING: "1"

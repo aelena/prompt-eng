@@ -7,6 +7,7 @@ Primera versión a partir de las diapositivas del curso de IA generativa (bloque
 ## 0.3 (actual)
 
 - [Notebooks](notebooks/README.md) ejecutables: salida estructurada con validación y reintentos, encadenamiento con comprobaciones, evaluación con modelo juez y su calibración, y RAG sencillo con citas. Salidas guardadas con `gpt-5.4-mini`, publicados en la web y con botón para abrirlos en Colab.
+- [Edición en PDF](https://aelena.com/prompt-eng/descargas/prompt-engineering.pdf), generada con Pandoc y Typst en el mismo workflow que la web.
 
 ## 0.2
 
@@ -19,10 +20,6 @@ Primera versión a partir de las diapositivas del curso de IA generativa (bloque
 - [Skill para agentes](skill/prompt-engineering/SKILL.md) con la guía destilada.
 
 ## Pendiente
-
-### Edición en PDF
-
-- PDF gratuito generado por un workflow a partir del mismo contenido, descargable desde la web.
 
 ### Ejemplos
 
