@@ -46,7 +46,7 @@ No hace falta saber programar para seguir casi toda la guía.
 ### [4. Riesgos](04-riesgos/)
 
 1. [Alucinaciones](04-riesgos/01-alucinaciones.md)
-2. [Seguridad](04-riesgos/02-seguridad.md): prompt injection, leaking, jailbreak, red teaming
+2. [Seguridad](04-riesgos/02-seguridad.md): prompt injection, leaking, jailbreak, red teaming y batería de pruebas
 3. [Antipatrones](04-riesgos/03-antipatrones.md)
 4. [Casos límite y prompts defensivos](04-riesgos/04-casos-limite.md): qué resuelve el prompt y qué el código
 
