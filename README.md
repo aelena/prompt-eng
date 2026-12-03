@@ -4,7 +4,7 @@
 
 > Prompt engineering es el arte de comunicarse con un modelo de lenguaje generativo.
 
-También se puede leer como web, con buscador: <https://aelena.github.io/prompt-eng/>.
+También se puede leer como web, con buscador: <https://aelena.com/prompt-eng/>.
 
 Esta guía nace del material de un curso de IA generativa y lo amplía con lo que hoy se considera buena práctica para trabajar con modelos de lenguaje, tanto desde un chat (ChatGPT, Claude, Gemini, Mistral...) como desde una API.
 
