@@ -76,6 +76,108 @@ Entre paso y paso, **revisa la salida** antes de seguir. Si un paso sale mal, lo
 - Puedes usar un modelo o una configuración distinta en cada paso (barato para clasificar, potente para redactar).
 - Es la base de casi cualquier flujo automatizado con LLM: clasificar, luego extraer, luego redactar, luego revisar.
 
+## Formas de encadenar
+
+No todas las cadenas son una línea recta. Hay cuatro formas básicas, y casi cualquier flujo es una combinación de ellas.
+
+### Secuencial
+
+Cada paso usa la salida del anterior, como una carrera de relevos.
+
+```mermaid
+flowchart LR
+    A[Extraer] --> B[Transformar] --> C[Generar]
+```
+
+Es la más común y la más fácil de depurar. El ejemplo del plan de marketing de arriba es secuencial.
+
+### En paralelo y después unir
+
+Varios análisis independientes sobre la misma entrada, y un paso final que los combina.
+
+```mermaid
+flowchart LR
+    E[Reseña] --> S[Sentimiento]
+    E --> F[Aspectos mencionados]
+    E --> P[Perfil del cliente]
+    S --> U[Informe unificado]
+    F --> U
+    P --> U
+```
+
+Cada rama es un prompt sencillo y enfocado, y las ramas no se contaminan entre sí. Es más rápida que la secuencial si se ejecuta con código, porque las ramas pueden ir a la vez.
+
+### Condicional
+
+Un primer paso clasifica la entrada y, según el resultado, se sigue un camino u otro.
+
+```mermaid
+flowchart LR
+    M[Mensaje del cliente] --> C{Clasificar}
+    C -->|queja| Q[Analizar problema y gravedad] --> R1[Respuesta con solución]
+    C -->|pregunta| P[Buscar en la base de conocimiento] --> R2[Respuesta informativa]
+    C -->|otro| H[Pasar a una persona]
+```
+
+Permite que cada tipo de entrada tenga un prompt especializado en lugar de un prompt gigante que intente cubrir todos los casos. El clasificador puede ser un modelo pequeño y barato.
+
+### Iterativa
+
+Generar, evaluar contra unos criterios y mejorar, en bucle, hasta alcanzar un umbral o un número máximo de vueltas.
+
+```mermaid
+flowchart LR
+    G[Generar] --> V[Evaluar con rúbrica]
+    V -->|por debajo del umbral| M[Mejorar] --> V
+    V -->|umbral alcanzado o 3 vueltas| F[Fin]
+```
+
+Es la versión encadenada de [reflection](04-verificacion-y-autocritica.md). Tres advertencias:
+
+- **Pon siempre un límite** de vueltas. La mayor parte de la mejora ocurre en las dos primeras; después el texto da vueltas o empeora.
+- **Un modelo que se evalúa a sí mismo tiende a ponerse buena nota.** La evaluación funciona mejor con una rúbrica concreta, en una llamada separada o con otro modelo.
+- **La puntuación es una señal, no una verdad.** Que el evaluador pase de un 5 a un 8 no garantiza que el texto sea mejor para tu lector. Revisa el resultado final.
+
+## Recetas habituales
+
+| Receta | Pasos | Para |
+|---|---|---|
+| **Extraer, transformar, generar** | Sacar los datos en bruto, reorganizarlos para un público, redactar | Resúmenes, informes, reutilizar contenido para otro formato o público |
+| **Analizar, planificar, ejecutar** | Entender la situación, proponer un plan, ejecutar un paso del plan | Cambios en código, planificación de proyectos, resolución de problemas |
+| **Generar, criticar, mejorar** | Primera versión, crítica con criterios, reescritura centrada en lo peor valorado | Textos comerciales, correos, presentaciones |
+
+En "analizar, planificar, ejecutar", detente después del plan y revísalo antes de ejecutar. Es el punto en que un error es más barato de corregir.
+
+## Comprobar entre pasos
+
+Si un paso produce algo malo, todos los siguientes trabajan sobre ello y el error se amplifica. Por eso, en cadenas automatizadas:
+
+- **Valida las salidas intermedias**, sobre todo las estructuradas: que el JSON se pueda leer, que estén los campos obligatorios, que los valores tengan sentido.
+- **Reintenta con el error.** Si la validación falla, vuelve a llamar al mismo paso diciéndole qué falló ("el campo `edad` debe ser un número; has devuelto un texto"). Suele bastar con un reintento.
+- **Ten un plan B.** Si el paso complejo falla repetidamente, cae a una versión más simple (una extracción básica en lugar del análisis completo) y marca el resultado como parcial.
+- **Guarda las salidas intermedias.** Cuando el resultado final sale mal, es la única forma de saber en qué paso se torció.
+
+En un chat, la comprobación entre pasos eres tú: lee cada salida antes de pedir el siguiente paso.
+
+## Velocidad, coste y fiabilidad
+
+| Para ganar... | Haz esto |
+|---|---|
+| Velocidad | Ejecuta en paralelo los pasos independientes; usa modelos pequeños en los pasos simples |
+| Coste | Modelos baratos para clasificar y extraer; límite de vueltas en los bucles; corta la cadena en cuanto tengas lo que necesitas |
+| Fiabilidad | Validación entre pasos, reintentos, plan B y registro de lo que produce cada paso |
+
+## ¿Sigue haciendo falta encadenar?
+
+Con los modelos razonadores actuales, muchas tareas que antes necesitaban tres prompts salen bien en uno solo bien escrito: el modelo hace internamente buena parte de la descomposición. La recomendación práctica es **empezar con un solo prompt y encadenar cuando haga falta**, es decir, cuando:
+
+- necesites revisar o validar un resultado intermedio antes de seguir,
+- cada paso pida un modelo, una configuración o unas herramientas distintas,
+- el prompt único falle de forma consistente en una parte concreta de la tarea,
+- quieras poder depurar y mejorar cada parte por separado.
+
+Y empieza por dos o tres pasos secuenciales. La mayoría de las tareas no necesitan arquitecturas más elaboradas.
+
 ## Chaining en una conversación
 
 En un chat, el chaining se hace naturalmente turno a turno. Un ejemplo de flujo completo con documentos adjuntos (ver [`ejemplos/negocio/consultora-chaining.md`](../ejemplos/negocio/consultora-chaining.md)):
