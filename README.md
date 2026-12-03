@@ -33,7 +33,7 @@ No hace falta saber programar para seguir casi toda la guía.
 2. [Batch y chaining](02-tecnicas/02-batch-y-chaining.md): secuencial, en paralelo, condicional e iterativa
 3. [Razonamiento](02-tecnicas/03-razonamiento.md): chain of thought, tree of thought, self-consistency
 4. [Verificación y autocrítica](02-tecnicas/04-verificacion-y-autocritica.md): self-assessment, reflection, chain of verification
-5. [Salida estructurada](02-tecnicas/05-salida-estructurada.md)
+5. [Salida estructurada](02-tecnicas/05-salida-estructurada.md): esquemas, nulos, listas, formato de error, JSON frente a YAML
 6. [Meta-prompting](02-tecnicas/06-meta-prompting.md)
 7. [Técnicas discutidas](02-tecnicas/07-tecnicas-discutidas.md): emotion prompting, cortesía y trucos que han caducado
 
