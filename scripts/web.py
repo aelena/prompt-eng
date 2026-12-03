@@ -20,7 +20,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 DOCS = RAIZ / "docs"
 CONFIG = RAIZ / "mkdocs.gen.yml"
 
-SECCIONES = ["01-fundamentos", "02-tecnicas", "03-patrones", "04-riesgos", "05-practica"]
+SECCIONES = ["01-fundamentos", "02-tecnicas", "03-patrones", "04-riesgos", "05-practica", "06-avanzado"]
 FICHEROS_RAIZ = ["README.md", "referencias.md", "ROADMAP.md"]
 
 # Nombre visible y orden de los dominios de ejemplos. Un dominio nuevo que no

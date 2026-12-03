@@ -12,7 +12,7 @@ Hoy conviven dos familias de modelos y la técnica cambia según cuál uses.
 | Cómo razonan | Solo si se lo pides en el prompt | Razonan internamente antes de responder |
 | Qué hacer | Pedir el razonamiento explícito ("analiza paso a paso") | Describir bien el problema y ajustar el esfuerzo de razonamiento; no hace falta guiarle paso a paso |
 
-Con un modelo razonador, un prompt que le dicta cada paso del razonamiento suele rendir peor que una descripción clara del objetivo y de los criterios de éxito. Lo que sí sigue ayudando es pedir que **compruebe** su respuesta antes de terminar.
+Con un modelo razonador, un prompt que le dicta cada paso del razonamiento suele rendir peor que una descripción clara del objetivo y de los criterios de éxito. Lo que sí sigue ayudando es pedir que **compruebe** su respuesta antes de terminar. Ver más en [prompting para modelos razonadores](../06-avanzado/01-modelos-razonadores.md).
 
 ## Chain of thought (CoT)
 

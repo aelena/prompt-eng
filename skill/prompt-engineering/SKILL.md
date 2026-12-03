@@ -86,7 +86,7 @@ Detalle: [mensajes y system prompt](https://aelena.com/prompt-eng/01-fundamentos
 | Salida que lee un programa | Salida estructurada nativa de la API; si no la hay, esquema en el prompt y validación en código |
 | Respuesta con riesgo de error factual | Dar las fuentes, permitir "no lo sé", pedir citas y verificar fuera del modelo |
 
-Detalle: [few-shot](https://aelena.com/prompt-eng/02-tecnicas/01-zero-one-few-shot/), [chaining](https://aelena.com/prompt-eng/02-tecnicas/02-batch-y-chaining/), [razonamiento](https://aelena.com/prompt-eng/02-tecnicas/03-razonamiento/).
+Detalle: [few-shot](https://aelena.com/prompt-eng/02-tecnicas/01-zero-one-few-shot/), [chaining](https://aelena.com/prompt-eng/02-tecnicas/02-batch-y-chaining/), [modelos razonadores](https://aelena.com/prompt-eng/06-avanzado/01-modelos-razonadores/), [context engineering](https://aelena.com/prompt-eng/06-avanzado/02-context-engineering/), [agentes y herramientas](https://aelena.com/prompt-eng/06-avanzado/03-agentes-y-herramientas/), [imágenes](https://aelena.com/prompt-eng/06-avanzado/05-multimodal/).
 
 ## Salida estructurada
 
@@ -167,4 +167,4 @@ Para un prompt que se reutiliza, propone una batería pequeña:
 
 El prompt está listo cuando cumple de forma consistente en varias ejecuciones y las mejoras ya son marginales. Para un prompt de un solo uso, "bastante bueno" basta.
 
-Detalle: [batería de pruebas](https://aelena.com/prompt-eng/04-riesgos/02-seguridad/#bateria-de-pruebas-para-un-system-prompt), [conjunto de evaluación](https://aelena.com/prompt-eng/ejemplos/datos-y-it/conjunto-de-evaluacion/).
+Detalle: [evaluar y optimizar](https://aelena.com/prompt-eng/06-avanzado/04-evaluacion/), [batería de pruebas](https://aelena.com/prompt-eng/04-riesgos/02-seguridad/#bateria-de-pruebas-para-un-system-prompt), [conjunto de evaluación](https://aelena.com/prompt-eng/ejemplos/datos-y-it/conjunto-de-evaluacion/).

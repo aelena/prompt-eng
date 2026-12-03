@@ -41,7 +41,7 @@ No hace falta saber programar para seguir casi toda la guía.
 4. [Verificación y autocrítica](02-tecnicas/04-verificacion-y-autocritica.md): self-assessment, reflection, chain of verification
 5. [Salida estructurada](02-tecnicas/05-salida-estructurada.md): esquemas, nulos, listas, formato de error, JSON frente a YAML
 6. [Meta-prompting](02-tecnicas/06-meta-prompting.md)
-7. [Técnicas discutidas](02-tecnicas/07-tecnicas-discutidas.md): emotion prompting, cortesía y trucos que han caducado
+7. [Técnicas discutidas](02-tecnicas/07-tecnicas-discutidas.md): emotion prompting, cortesía, trucos que han caducado y qué sigue vigente en 2026
 
 ### [3. Patrones](03-patrones/README.md)
 
@@ -61,6 +61,15 @@ No hace falta saber programar para seguir casi toda la guía.
 1. [Tu biblioteca de prompts](05-practica/01-biblioteca-de-prompts.md)
 2. [Trabajar con documentos](05-practica/02-trabajar-con-documentos.md)
 3. [Instrucciones personalizadas](05-practica/03-instrucciones-personalizadas.md)
+
+### [6. Avanzado](06-avanzado/README.md)
+
+1. [Modelos razonadores](06-avanzado/01-modelos-razonadores.md): qué técnicas dejan de hacer falta y qué ayuda más que antes
+2. [Context engineering](06-avanzado/02-context-engineering.md): qué entra en el contexto, RAG, tareas largas
+3. [Agentes y herramientas](06-avanzado/03-agentes-y-herramientas.md): el encargo, describir herramientas, AGENTS.md, skills, seguridad
+4. [Evaluar y optimizar](06-avanzado/04-evaluacion.md): conjunto de casos, modelo como juez, bucle de mejora
+5. [Imágenes, documentos y audio](06-avanzado/05-multimodal.md)
+6. [Generar imágenes](06-avanzado/06-generacion-de-imagen.md)
 
 ### [Ejemplos](ejemplos/README.md)
 
@@ -121,6 +130,15 @@ prompt-eng/
 │   ├── 01-biblioteca-de-prompts.md
 │   ├── 02-trabajar-con-documentos.md
 │   └── 03-instrucciones-personalizadas.md
+│
+├── 06-avanzado/
+│   ├── README.md
+│   ├── 01-modelos-razonadores.md
+│   ├── 02-context-engineering.md
+│   ├── 03-agentes-y-herramientas.md
+│   ├── 04-evaluacion.md
+│   ├── 05-multimodal.md
+│   └── 06-generacion-de-imagen.md
 │
 └── ejemplos/
     ├── README.md                           Índice de ejemplos
@@ -194,7 +212,7 @@ Las secciones numeradas se leen en orden; cada una tiene un `README.md` con su �
 2. Haz los ejercicios de condicionar la respuesta y de audiencia de [Principios básicos](01-fundamentos/04-principios-basicos.md).
 3. Prueba el [few-shot de ironía y sarcasmo](ejemplos/clasificacion-y-extraccion/ironia-sarcasmo-proverbios.md).
 
-**Si vas a usarlo en serio:** recorre las cinco secciones en orden y, antes de trabajar con datos reales, lee [Riesgos](04-riesgos/README.md).
+**Si vas a usarlo en serio:** recorre las secciones en orden y, antes de trabajar con datos reales, lee [Riesgos](04-riesgos/README.md).
 
 **Si buscas un prompt para algo concreto:** ve directamente a [Ejemplos](ejemplos/README.md) y a [Frameworks](03-patrones/01-frameworks.md).
 
@@ -206,7 +224,7 @@ Prueba el mismo prompt en dos o tres modelos distintos y guarda las respuestas. 
 
 ## Estado
 
-Versión 0.1. Primera versión completa en castellano. Próximos pasos: edición en inglés, más ejemplos por dominio y una revisión a fondo del estado del arte (modelos razonadores, context engineering, evaluación de prompts, prompting para agentes). Ver la [hoja de ruta](ROADMAP.md).
+Versión 0.2. Guía completa en castellano, con una sección avanzada sobre modelos razonadores, context engineering, agentes, evaluación y modelos multimodales. Próximos pasos: ejemplos ejecutables, más dominios y edición en inglés. Ver la [hoja de ruta](ROADMAP.md).
 
 ## Skill para agentes
 
