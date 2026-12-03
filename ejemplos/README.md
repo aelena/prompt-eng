@@ -80,6 +80,7 @@ Cada ejemplo sigue la misma estructura: objetivo, prompts, qué observar y varia
 | Ejemplo | Técnicas | Nivel |
 |---|---|---|
 | [Brainstorming de producto](producto/brainstorming-de-producto.md) | Prompting suave, contexto del problema | Inicial |
+| [Iterar un prompt, versión a versión](producto/iterar-un-prompt.md) | Diagnóstico síntoma, causa y arreglo | Inicial |
 | [Escenarios de prueba para un e-commerce](producto/escenarios-de-prueba.md) | Rol, ejemplos, casos extremos | Intermedio |
 
 ### Atención al cliente

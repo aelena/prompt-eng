@@ -41,7 +41,7 @@ No hace falta saber programar para seguir casi toda la guía.
 
 1. [Frameworks de prompting](03-patrones/01-frameworks.md): CLEAR, SWOT, PAR, AIDA, STAR
 2. [Patrones de interacción](03-patrones/02-patrones-de-interaccion.md)
-3. [Conversación y feedback](03-patrones/03-conversacion-y-feedback.md)
+3. [Conversación y feedback](03-patrones/03-conversacion-y-feedback.md): llevar la conversación, diagnosticar respuestas fallidas e iterar con método
 
 ### [4. Riesgos](04-riesgos/)
 
@@ -58,7 +58,7 @@ No hace falta saber programar para seguir casi toda la guía.
 
 ### [Ejemplos](ejemplos/)
 
-Cuarenta y tres prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
+Cuarenta y cuatro prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
 
 ### [Referencias](referencias.md)
 
@@ -152,7 +152,8 @@ prompt-eng/
     │   └── revision-de-sesgos-en-oferta.md
     ├── producto/
     │   ├── brainstorming-de-producto.md
-    │   └── escenarios-de-prueba.md
+    │   ├── escenarios-de-prueba.md
+    │   └── iterar-un-prompt.md
     ├── atencion-al-cliente/
     │   ├── articulo-base-de-conocimiento.md
     │   ├── asistente-con-ambito.md

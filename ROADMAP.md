@@ -24,6 +24,5 @@ Primera versión a partir de las diapositivas del curso de IA generativa (bloque
 ### Ejemplos
 
 - Más dominios: educación, sector público, sanidad, ingeniería, programación.
-- Un ejemplo trabajado de principio a fin con versiones del prompt y su evolución.
 - Ejemplos de salida estructurada y chaining ejecutables desde una API (notebooks o scripts).
 - Resultados de ejemplo con modelos actuales para los ejemplos que solo tienen resultados de 2024.
