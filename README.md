@@ -22,7 +22,7 @@ No hace falta saber programar para seguir casi toda la guía.
 
 1. [Qué es el prompt engineering](01-fundamentos/01-que-es-prompt-engineering.md): definición, para qué sirve, tokens y ventana de contexto
 2. [Anatomía de un prompt](01-fundamentos/02-anatomia-de-un-prompt.md): tarea, contexto, datos, salida, ejemplos y restricciones
-3. [Roles de mensaje y system prompt](01-fundamentos/03-mensajes-y-system-prompt.md): system, user, assistant y jerarquía de instrucciones
+3. [Roles de mensaje y system prompt](01-fundamentos/03-mensajes-y-system-prompt.md): system, user, assistant, ámbito explícito, system prompt por capas y jerarquía de instrucciones
 4. [Principios básicos](01-fundamentos/04-principios-basicos.md): especificidad, audiencia, rol, tono, cuantificar, dividir
 5. [Delimitadores y formato](01-fundamentos/05-delimitadores-y-formato.md): XML, Markdown, formato de salida, orden de las partes
 6. [Parámetros del modelo](01-fundamentos/06-parametros-del-modelo.md): temperature, top_p, penalizaciones, esfuerzo de razonamiento
@@ -58,7 +58,7 @@ No hace falta saber programar para seguir casi toda la guía.
 
 ### [Ejemplos](ejemplos/)
 
-Cuarenta y dos prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
+Cuarenta y tres prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
 
 ### [Referencias](referencias.md)
 
@@ -155,6 +155,7 @@ prompt-eng/
     │   └── escenarios-de-prueba.md
     ├── atencion-al-cliente/
     │   ├── articulo-base-de-conocimiento.md
+    │   ├── asistente-con-ambito.md
     │   ├── resena-negativa.md
     │   ├── system-prompt-chatbot.md
     │   └── triaje-de-tickets.md

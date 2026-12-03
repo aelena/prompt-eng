@@ -87,6 +87,7 @@ Cada ejemplo sigue la misma estructura: objetivo, prompts, qué observar y varia
 | Ejemplo | Técnicas | Nivel |
 |---|---|---|
 | [Responder a una reseña negativa](atencion-al-cliente/resena-negativa.md) | Rol, contexto, objetivo doble | Inicial |
+| [Asistente con ámbito explícito](atencion-al-cliente/asistente-con-ambito.md) | Ámbito dentro, frontera y fuera | Intermedio |
 | [Triaje de tickets de soporte](atencion-al-cliente/triaje-de-tickets.md) | Few-shot, JSON, lote | Intermedio |
 | [Artículo de base de conocimiento](atencion-al-cliente/articulo-base-de-conocimiento.md) | Síntesis de fuentes, anonimización | Intermedio |
 | [System prompt de un chatbot](atencion-al-cliente/system-prompt-chatbot.md) | Ámbito, escalado, pruebas de robustez | Avanzado |
