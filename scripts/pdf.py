@@ -77,6 +77,11 @@ def portada(version: str) -> str:
   #text(11pt)[Antonio Elena] \\
   #text(10pt, fill: luma(90))[Versión {version} · {meses[fecha.month - 1]} de {fecha.year}] \\
   #text(10pt)[#link("{WEB}")[aelena.com/prompt-eng]]
+  #v(0.6cm)
+  #grid(columns: (auto, 1fr), column-gutter: 0.4cm, align: horizon,
+    link("https://creativecommons.org/licenses/by/4.0/deed.es")[#image("/assets/cc-by.svg", width: 2.2cm)],
+    text(8pt, fill: luma(90))[Esta obra está bajo una licencia Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0). Puedes copiarla, adaptarla y usarla para cualquier fin citando la autoría.],
+  )
 ]
 #outline(title: [Contenido], depth: 2, indent: 1.2em)
 """
@@ -207,7 +212,7 @@ def main() -> int:
     cuerpo = cuerpo.replace("align(center)[#table(", "align(left)[#table(")
     typ = trabajo / "guia.typ"
     typ.write_text(ESTILO + portada(version()) + cuerpo, encoding="utf-8", newline="\n")
-    typst.compile(str(typ), output=str(PDF))
+    typst.compile(str(typ), output=str(PDF), root=str(RAIZ))
     print(f"{PDF.relative_to(RAIZ)}: {PDF.stat().st_size // 1024} KB")
     return 0
 

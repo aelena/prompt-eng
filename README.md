@@ -1,7 +1,7 @@
 # Prompt Engineering
 
 <!-- badges-start -->
-[![Web](https://img.shields.io/github/actions/workflow/status/aelena/prompt-eng/web.yml?branch=main&label=web&style=flat)](https://github.com/aelena/prompt-eng/actions/workflows/web.yml) [![Leer online](https://img.shields.io/badge/leer%20online-aelena.com%2Fprompt--eng-526CFE?style=flat&logo=materialformkdocs&logoColor=white)](https://aelena.com/prompt-eng/) [![PDF](https://img.shields.io/badge/PDF-descargar-B30B00?style=flat&logo=adobeacrobatreader&logoColor=white)](https://aelena.com/prompt-eng/descargas/prompt-engineering.pdf) [![Skill](https://img.shields.io/badge/agent%20skill-SKILL.md-D97757?style=flat&logo=claude&logoColor=white)](skill/prompt-engineering/SKILL.md) [![Idioma](https://img.shields.io/badge/idioma-castellano-C60B1E?style=flat)](#convenciones) [![Último commit](https://img.shields.io/github/last-commit/aelena/prompt-eng?style=flat&label=%C3%BAltimo%20cambio)](https://github.com/aelena/prompt-eng/commits/main)
+[![Web](https://img.shields.io/github/actions/workflow/status/aelena/prompt-eng/web.yml?branch=main&label=web&style=flat)](https://github.com/aelena/prompt-eng/actions/workflows/web.yml) [![Leer online](https://img.shields.io/badge/leer%20online-aelena.com%2Fprompt--eng-526CFE?style=flat&logo=materialformkdocs&logoColor=white)](https://aelena.com/prompt-eng/) [![PDF](https://img.shields.io/badge/PDF-descargar-B30B00?style=flat&logo=adobeacrobatreader&logoColor=white)](https://aelena.com/prompt-eng/descargas/prompt-engineering.pdf) [![Skill](https://img.shields.io/badge/agent%20skill-SKILL.md-D97757?style=flat&logo=claude&logoColor=white)](skill/prompt-engineering/SKILL.md) [![Licencia: CC BY 4.0](https://img.shields.io/badge/licencia-CC%20BY%204.0-EF9421?style=flat&logo=creativecommons&logoColor=white)](LICENSE) [![Idioma](https://img.shields.io/badge/idioma-castellano-C60B1E?style=flat)](#convenciones) [![Último commit](https://img.shields.io/github/last-commit/aelena/prompt-eng?style=flat&label=%C3%BAltimo%20cambio)](https://github.com/aelena/prompt-eng/commits/main)
 <!-- badges-end -->
 
 **Guía práctica de prompt engineering en castellano: fundamentos, técnicas, patrones, riesgos y una colección de prompts de ejemplo listos para probar.**
@@ -88,6 +88,7 @@ Guías oficiales de OpenAI, Anthropic y Google, cursos, artículos de referencia
 ```text
 prompt-eng/
 ├── README.md
+├── LICENSE                                 CC BY 4.0
 ├── ROADMAP.md                              Hoja de ruta y pendientes
 ├── referencias.md                          Guías, artículos y herramientas
 ├── skill/prompt-engineering/SKILL.md       La guía destilada como skill para agentes
@@ -274,6 +275,14 @@ python scripts/pdf.py
 - Sin rayas (em dash) en el texto.
 - Los prompts se dejan en el idioma en que se probaron o en el que funcionan mejor; algunos están en inglés a propósito.
 - Los resultados de ejemplo indican el modelo y el año con que se obtuvieron, también las salidas guardadas de los notebooks.
+
+## Licencia
+
+[![Licencia Creative Commons Reconocimiento 4.0](assets/cc-by.svg)](https://creativecommons.org/licenses/by/4.0/deed.es)
+
+El contenido de esta guía (texto, ejemplos, notebooks y skill) se publica bajo la licencia [Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes copiarlo, adaptarlo y usarlo para cualquier fin, también comercial, siempre que cites la autoría y enlaces a la licencia, indicando si has hecho cambios. Texto legal completo en [LICENSE](LICENSE).
+
+Forma sugerida de citarla: *Antonio Elena, Prompt Engineering: guía práctica en castellano, <https://aelena.com/prompt-eng/>, CC BY 4.0.*
 
 ## Autor
 

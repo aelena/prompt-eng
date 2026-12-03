@@ -8,6 +8,7 @@ site_url: https://aelena.com/prompt-eng/
 repo_url: https://github.com/aelena/prompt-eng
 repo_name: aelena/prompt-eng
 edit_uri: edit/main/
+copyright: 'Antonio Elena · <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>'
 docs_dir: docs
 site_dir: site
 

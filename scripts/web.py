@@ -76,7 +76,7 @@ def copiar() -> None:
     DOCS.mkdir(exist_ok=True)
     for nombre in FICHEROS_RAIZ:
         shutil.copy2(RAIZ / nombre, DOCS / nombre)
-    for carpeta in SECCIONES + ["ejemplos", "notebooks", "skill"]:
+    for carpeta in SECCIONES + ["ejemplos", "notebooks", "skill", "assets"]:
         shutil.copytree(RAIZ / carpeta, DOCS / carpeta, dirs_exist_ok=True)
     # El PDF, si se ha generado antes con scripts/pdf.py.
     pdf = RAIZ / "descargas" / "prompt-engineering.pdf"

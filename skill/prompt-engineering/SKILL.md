@@ -1,6 +1,7 @@
 ---
 name: prompt-engineering
 description: Escribe, revisa y depura prompts y system prompts para modelos de lenguaje (chat, API o agentes) con criterios prácticos y actuales. Úsala cuando el usuario pida escribir o mejorar un prompt, un system prompt, instrucciones para un asistente o un agente, ejemplos few-shot o un esquema de salida estructurada; cuando pregunte por qué un prompt falla o da respuestas inconsistentes; o cuando quiera una batería de pruebas para un prompt. Writes, reviews and debugs prompts and system prompts; use for "write a prompt", "improve this prompt", "why does my prompt fail", "system prompt for a chatbot", "few-shot examples", "test my prompt".
+license: CC-BY-4.0
 ---
 
 # Prompt engineering
