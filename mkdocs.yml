@@ -1,0 +1,64 @@
+# Configuración base de la web (GitHub Pages).
+# No se usa directamente: scripts/web.py copia el contenido a docs/, genera la navegación
+# en mkdocs.gen.yml (que hereda de este fichero) y lanza MkDocs. Ver "Web" en el README.
+
+site_name: Prompt Engineering
+site_description: Guía práctica de prompt engineering en castellano
+site_url: https://aelena.github.io/prompt-eng/
+repo_url: https://github.com/aelena/prompt-eng
+repo_name: aelena/prompt-eng
+edit_uri: edit/main/
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.indexes
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+
+plugins:
+  - search:
+      lang: es
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  links:
+    not_found: warn
+    anchors: warn

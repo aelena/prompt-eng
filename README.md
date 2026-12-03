@@ -4,6 +4,8 @@
 
 > Prompt engineering es el arte de comunicarse con un modelo de lenguaje generativo.
 
+También se puede leer como web, con buscador: <https://aelena.github.io/prompt-eng/>.
+
 Esta guía nace del material de un curso de IA generativa y lo amplía con lo que hoy se considera buena práctica para trabajar con modelos de lenguaje, tanto desde un chat (ChatGPT, Claude, Gemini, Mistral...) como desde una API.
 
 No hay trucos mágicos ni recetas que funcionen siempre. Escribir buenos prompts es un proceso iterativo de prueba y error, y los modelos cambian cada pocos meses: técnicas que eran imprescindibles dejan de serlo y aparecen otras. La guía intenta separar lo estable (claridad, contexto, ejemplos, estructura, verificación) de lo que depende del modelo concreto, y avisa cuando algo ha caducado.
@@ -18,7 +20,7 @@ No hace falta saber programar para seguir casi toda la guía.
 
 ## Contenido
 
-### [1. Fundamentos](01-fundamentos/)
+### [1. Fundamentos](01-fundamentos/README.md)
 
 1. [Qué es el prompt engineering](01-fundamentos/01-que-es-prompt-engineering.md): definición, para qué sirve, tokens y ventana de contexto
 2. [Anatomía de un prompt](01-fundamentos/02-anatomia-de-un-prompt.md): tarea, contexto, datos, salida, ejemplos y restricciones
@@ -27,7 +29,7 @@ No hace falta saber programar para seguir casi toda la guía.
 5. [Delimitadores y formato](01-fundamentos/05-delimitadores-y-formato.md): XML, Markdown, formato de salida, orden de las partes
 6. [Parámetros del modelo](01-fundamentos/06-parametros-del-modelo.md): temperature, top_p, penalizaciones, esfuerzo de razonamiento
 
-### [2. Técnicas](02-tecnicas/)
+### [2. Técnicas](02-tecnicas/README.md)
 
 1. [Zero, one y few-shot](02-tecnicas/01-zero-one-few-shot.md)
 2. [Batch y chaining](02-tecnicas/02-batch-y-chaining.md): secuencial, en paralelo, condicional e iterativa
@@ -37,26 +39,26 @@ No hace falta saber programar para seguir casi toda la guía.
 6. [Meta-prompting](02-tecnicas/06-meta-prompting.md)
 7. [Técnicas discutidas](02-tecnicas/07-tecnicas-discutidas.md): emotion prompting, cortesía y trucos que han caducado
 
-### [3. Patrones](03-patrones/)
+### [3. Patrones](03-patrones/README.md)
 
 1. [Frameworks de prompting](03-patrones/01-frameworks.md): CLEAR, SWOT, PAR, AIDA, STAR
 2. [Patrones de interacción](03-patrones/02-patrones-de-interaccion.md)
 3. [Conversación y feedback](03-patrones/03-conversacion-y-feedback.md): llevar la conversación, diagnosticar respuestas fallidas e iterar con método
 
-### [4. Riesgos](04-riesgos/)
+### [4. Riesgos](04-riesgos/README.md)
 
 1. [Alucinaciones](04-riesgos/01-alucinaciones.md)
 2. [Seguridad](04-riesgos/02-seguridad.md): prompt injection, leaking, jailbreak, red teaming y batería de pruebas
 3. [Antipatrones](04-riesgos/03-antipatrones.md)
 4. [Casos límite y prompts defensivos](04-riesgos/04-casos-limite.md): qué resuelve el prompt y qué el código
 
-### [5. Práctica](05-practica/)
+### [5. Práctica](05-practica/README.md)
 
 1. [Tu biblioteca de prompts](05-practica/01-biblioteca-de-prompts.md)
 2. [Trabajar con documentos](05-practica/02-trabajar-con-documentos.md)
 3. [Instrucciones personalizadas](05-practica/03-instrucciones-personalizadas.md)
 
-### [Ejemplos](ejemplos/)
+### [Ejemplos](ejemplos/README.md)
 
 Cuarenta y cuatro prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
 
@@ -71,6 +73,11 @@ prompt-eng/
 ├── README.md
 ├── ROADMAP.md                              Hoja de ruta y pendientes
 ├── referencias.md                          Guías, artículos y herramientas
+├── mkdocs.yml                              Configuración de la web
+├── scripts/
+│   ├── web.py                              Prepara y construye la web
+│   └── requirements-web.txt
+├── .github/workflows/web.yml               Publica la web en GitHub Pages
 │
 ├── 01-fundamentos/
 │   ├── README.md
@@ -182,9 +189,9 @@ Las secciones numeradas se leen en orden; cada una tiene un `README.md` con su �
 2. Haz los ejercicios de condicionar la respuesta y de audiencia de [Principios básicos](01-fundamentos/04-principios-basicos.md).
 3. Prueba el [few-shot de ironía y sarcasmo](ejemplos/clasificacion-y-extraccion/ironia-sarcasmo-proverbios.md).
 
-**Si vas a usarlo en serio:** recorre las cinco secciones en orden y, antes de trabajar con datos reales, lee [Riesgos](04-riesgos/).
+**Si vas a usarlo en serio:** recorre las cinco secciones en orden y, antes de trabajar con datos reales, lee [Riesgos](04-riesgos/README.md).
 
-**Si buscas un prompt para algo concreto:** ve directamente a [Ejemplos](ejemplos/) y a [Frameworks](03-patrones/01-frameworks.md).
+**Si buscas un prompt para algo concreto:** ve directamente a [Ejemplos](ejemplos/README.md) y a [Frameworks](03-patrones/01-frameworks.md).
 
 ## Cómo usar los ejemplos
 
@@ -195,6 +202,17 @@ Prueba el mismo prompt en dos o tres modelos distintos y guarda las respuestas. 
 ## Estado
 
 Versión 0.1. Primera versión completa en castellano. Próximos pasos: edición en inglés, más ejemplos por dominio y una revisión a fondo del estado del arte (modelos razonadores, context engineering, evaluación de prompts, prompting para agentes). Ver la [hoja de ruta](ROADMAP.md).
+
+## Web
+
+La web se genera con [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) y se publica sola en GitHub Pages con cada push a `main`. El contenido sigue siendo el de las carpetas del repositorio: `scripts/web.py` lo copia a `docs/`, genera la navegación a partir de los títulos de cada fichero y lanza MkDocs. Un capítulo o un ejemplo nuevo aparece en la web sin tocar la configuración.
+
+Para verla en local:
+
+```bash
+pip install -r scripts/requirements-web.txt
+python scripts/web.py serve
+```
 
 ## Convenciones
 

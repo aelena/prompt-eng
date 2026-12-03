@@ -25,3 +25,8 @@ memoria.md
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Web generada (scripts/web.py).
+/docs/
+/site/
+/mkdocs.gen.yml
