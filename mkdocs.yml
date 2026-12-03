@@ -47,6 +47,12 @@ plugins:
       lang: es
   # Descarga las fuentes y demás recursos externos al construir y los sirve desde
   # la propia web: el navegador del lector no contacta con Google.
+  # Muestra los notebooks con sus salidas guardadas. No los ejecuta: la web se
+  # construye sin clave y sin coste.
+  - mkdocs-jupyter:
+      execute: false
+      include_source: true
+      include: ["notebooks/*.ipynb"]
   - privacy
 
 markdown_extensions:

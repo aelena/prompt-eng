@@ -7,10 +7,12 @@ Uso:
 
 El contenido vive en la raíz del repositorio para que se lea bien en GitHub.
 MkDocs necesita una carpeta aparte, así que este script copia los .md a docs/
-y genera la navegación a partir de los títulos (# ...) de cada fichero.
+y genera la navegación a partir de los títulos (# ...) de cada fichero,
+también de los notebooks (su primera celda de texto).
 Al añadir un capítulo o un ejemplo no hay que tocar nada: entra solo.
 """
 
+import json
 import shutil
 import subprocess
 import sys
@@ -43,7 +45,12 @@ DOMINIOS = {
 
 
 def titulo(ruta: Path) -> str:
-    for linea in ruta.read_text(encoding="utf-8").splitlines():
+    if ruta.suffix == ".ipynb":
+        celdas = json.loads(ruta.read_text(encoding="utf-8"))["cells"]
+        texto = "\n".join("".join(c["source"]) for c in celdas if c["cell_type"] == "markdown")
+    else:
+        texto = ruta.read_text(encoding="utf-8")
+    for linea in texto.splitlines():
         if linea.startswith("# "):
             return linea[2:].strip()
     return ruta.stem
@@ -58,8 +65,8 @@ def entrada(ruta: Path, sangria: int) -> str:
     return " " * sangria + f"- {comillas(titulo(ruta))}: {rel}"
 
 
-def capitulos(carpeta: Path) -> list[Path]:
-    return sorted(p for p in carpeta.glob("*.md") if p.name != "README.md" and not p.name.startswith("_"))
+def capitulos(carpeta: Path, patron: str = "*.md") -> list[Path]:
+    return sorted(p for p in carpeta.glob(patron) if p.name != "README.md" and not p.name.startswith("_"))
 
 
 def copiar() -> None:
@@ -69,7 +76,7 @@ def copiar() -> None:
     DOCS.mkdir(exist_ok=True)
     for nombre in FICHEROS_RAIZ:
         shutil.copy2(RAIZ / nombre, DOCS / nombre)
-    for carpeta in SECCIONES + ["ejemplos", "skill"]:
+    for carpeta in SECCIONES + ["ejemplos", "notebooks", "skill"]:
         shutil.copytree(RAIZ / carpeta, DOCS / carpeta, dirs_exist_ok=True)
 
     for destino in sorted(DOCS.rglob("*"), reverse=True):
@@ -101,6 +108,10 @@ def navegacion() -> list[str]:
         nombre = DOMINIOS.get(carpeta.name, carpeta.name.replace("-", " ").capitalize())
         nav.append(f"    - {comillas(nombre)}:")
         nav += [entrada(p, 6) for p in capitulos(carpeta)]
+
+    nav.append(f"  - {comillas(titulo(RAIZ / 'notebooks' / 'README.md'))}:")
+    nav.append("    - notebooks/README.md")
+    nav += [entrada(p, 4) for p in capitulos(RAIZ / "notebooks", "*.ipynb")]
 
     nav.append(f"  - {comillas('Skill para agentes')}: skill/prompt-engineering/SKILL.md")
     nav.append(entrada(RAIZ / "referencias.md", 2))

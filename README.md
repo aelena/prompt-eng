@@ -75,6 +75,10 @@ No hace falta saber programar para seguir casi toda la guía.
 
 Cuarenta y cuatro prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
 
+### [Notebooks](notebooks/README.md)
+
+Cuatro ejemplos ejecutables en Python, con las respuestas guardadas para leerlos sin ejecutar nada y un botón para abrirlos en Colab: [salida estructurada con validación y reintentos](notebooks/01-salida-estructurada.ipynb), [una cadena de tres pasos con comprobaciones](notebooks/02-encadenamiento.ipynb), [evaluar dos versiones de un prompt con un modelo como juez](notebooks/03-evaluacion.ipynb) y [RAG sencillo con citas](notebooks/04-rag-sencillo.ipynb). Para ejecutarlos hace falta una clave propia de un proveedor compatible con la API de OpenAI o un modelo local con Ollama, gratis. Ver [coste y clave](notebooks/README.md#coste-y-clave).
+
 ### [Referencias](referencias.md)
 
 Guías oficiales de OpenAI, Anthropic y Google, cursos, artículos de referencia sobre cada técnica y herramientas.
@@ -139,6 +143,13 @@ prompt-eng/
 │   ├── 04-evaluacion.md
 │   ├── 05-multimodal.md
 │   └── 06-generacion-de-imagen.md
+│
+├── notebooks/                              Ejemplos ejecutables (Jupyter)
+│   ├── README.md
+│   ├── 01-salida-estructurada.ipynb
+│   ├── 02-encadenamiento.ipynb
+│   ├── 03-evaluacion.ipynb
+│   └── 04-rag-sencillo.ipynb
 │
 └── ejemplos/
     ├── README.md                           Índice de ejemplos
@@ -214,6 +225,8 @@ Las secciones numeradas se leen en orden; cada una tiene un `README.md` con su �
 
 **Si vas a usarlo en serio:** recorre las secciones en orden y, antes de trabajar con datos reales, lee [Riesgos](04-riesgos/README.md).
 
+**Si programas:** abre los [notebooks](notebooks/README.md) en Colab y cambia los prompts para ver qué pasa.
+
 **Si buscas un prompt para algo concreto:** ve directamente a [Ejemplos](ejemplos/README.md) y a [Frameworks](03-patrones/01-frameworks.md).
 
 ## Cómo usar los ejemplos
@@ -224,7 +237,7 @@ Prueba el mismo prompt en dos o tres modelos distintos y guarda las respuestas. 
 
 ## Estado
 
-Versión 0.2. Guía completa en castellano, con una sección avanzada sobre modelos razonadores, context engineering, agentes, evaluación y modelos multimodales. Próximos pasos: ejemplos ejecutables, más dominios y edición en inglés. Ver la [hoja de ruta](ROADMAP.md).
+Versión 0.3. Guía completa en castellano, con una sección avanzada sobre modelos razonadores, context engineering, agentes, evaluación y modelos multimodales, y cuatro notebooks ejecutables. Próximos pasos: más dominios, edición en PDF y edición en inglés. Ver la [hoja de ruta](ROADMAP.md).
 
 ## Skill para agentes
 
@@ -234,7 +247,7 @@ Sigue el formato abierto de Agent Skills. Para usarla con Claude Code, copia la 
 
 ## Web
 
-La web se genera con [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) y se publica sola en GitHub Pages con cada push a `main`. El contenido sigue siendo el de las carpetas del repositorio: `scripts/web.py` lo copia a `docs/`, genera la navegación a partir de los títulos de cada fichero y lanza MkDocs. Un capítulo o un ejemplo nuevo aparece en la web sin tocar la configuración.
+La web se genera con [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) y se publica sola en GitHub Pages con cada push a `main`. El contenido sigue siendo el de las carpetas del repositorio: `scripts/web.py` lo copia a `docs/`, genera la navegación a partir de los títulos de cada fichero y lanza MkDocs. Un capítulo, un ejemplo o un notebook nuevo aparece en la web sin tocar la configuración. Los notebooks se muestran con sus salidas guardadas ([mkdocs-jupyter](https://github.com/danielfrg/mkdocs-jupyter)); la web no los ejecuta, así que construirla no necesita clave ni cuesta nada.
 
 Para verla en local:
 
@@ -248,7 +261,7 @@ python scripts/web.py serve
 - Castellano de España, tuteo.
 - Sin rayas (em dash) en el texto.
 - Los prompts se dejan en el idioma en que se probaron o en el que funcionan mejor; algunos están en inglés a propósito.
-- Los resultados de ejemplo indican el modelo y el año con que se obtuvieron.
+- Los resultados de ejemplo indican el modelo y el año con que se obtuvieron, también las salidas guardadas de los notebooks.
 
 ## Autor
 

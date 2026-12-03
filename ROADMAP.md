@@ -4,7 +4,11 @@
 
 Primera versión a partir de las diapositivas del curso de IA generativa (bloque de Prompt Engineering) y de los ejemplos de clase, enriquecida con material sobre jerarquía de instrucciones, delimitadores, salida estructurada, reflection, meta-prompting y modelos razonadores.
 
-## 0.2 (actual)
+## 0.3 (actual)
+
+- [Notebooks](notebooks/README.md) ejecutables: salida estructurada con validación y reintentos, encadenamiento con comprobaciones, evaluación con modelo juez y su calibración, y RAG sencillo con citas. Salidas guardadas con `gpt-5.4-mini`, publicados en la web y con botón para abrirlos en Colab.
+
+## 0.2
 
 - Ejemplos para trece dominios de negocio.
 - Material adaptado de *The Prompting Book*: casos límite y prompts defensivos, ámbito explícito, system prompts por capas, batería de pruebas, diagnóstico de respuestas, formas de encadenar, salida estructurada robusta, antipatrones, few-shot contrastivo y roles.
@@ -16,9 +20,9 @@ Primera versión a partir de las diapositivas del curso de IA generativa (bloque
 
 ## Pendiente
 
-### Ejemplos ejecutables
+### Edición en PDF
 
-- Notebooks de Jupyter con salida estructurada, chaining, evaluación y RAG sencillo, con las salidas guardadas, publicados en la web y con botón para abrirlos en Colab.
+- PDF gratuito generado por un workflow a partir del mismo contenido, descargable desde la web.
 
 ### Ejemplos
 
