@@ -63,6 +63,82 @@ Dieciséis prompts completos organizados por dominio (redacción, marketing, neg
 
 Guías oficiales de OpenAI, Anthropic y Google, cursos, artículos de referencia sobre cada técnica y herramientas.
 
+## Estructura del proyecto
+
+```text
+prompt-eng/
+├── README.md
+├── ROADMAP.md                              Hoja de ruta y pendientes
+├── referencias.md                          Guías, artículos y herramientas
+│
+├── 01-fundamentos/
+│   ├── README.md
+│   ├── 01-que-es-prompt-engineering.md
+│   ├── 02-anatomia-de-un-prompt.md
+│   ├── 03-mensajes-y-system-prompt.md
+│   ├── 04-principios-basicos.md
+│   ├── 05-delimitadores-y-formato.md
+│   └── 06-parametros-del-modelo.md
+│
+├── 02-tecnicas/
+│   ├── README.md
+│   ├── 01-zero-one-few-shot.md
+│   ├── 02-batch-y-chaining.md
+│   ├── 03-razonamiento.md
+│   ├── 04-verificacion-y-autocritica.md
+│   ├── 05-salida-estructurada.md
+│   ├── 06-meta-prompting.md
+│   └── 07-tecnicas-discutidas.md
+│
+├── 03-patrones/
+│   ├── README.md
+│   ├── 01-frameworks.md
+│   ├── 02-patrones-de-interaccion.md
+│   └── 03-conversacion-y-feedback.md
+│
+├── 04-riesgos/
+│   ├── README.md
+│   ├── 01-alucinaciones.md
+│   ├── 02-seguridad.md
+│   └── 03-antipatrones.md
+│
+├── 05-practica/
+│   ├── README.md
+│   ├── 01-biblioteca-de-prompts.md
+│   ├── 02-trabajar-con-documentos.md
+│   └── 03-instrucciones-personalizadas.md
+│
+└── ejemplos/
+    ├── README.md                           Índice de ejemplos
+    ├── _plantilla.md                       Plantilla para añadir ejemplos
+    ├── redaccion/
+    │   ├── resumen-de-libro.md
+    │   ├── mensaje-de-error.md
+    │   └── explicar-segun-audiencia.md
+    ├── marketing/
+    │   ├── descripciones-de-producto.md
+    │   ├── eslogan-y-mision.md
+    │   └── estrategia-de-contenidos.md
+    ├── negocio/
+    │   ├── investigacion-de-mercado.md
+    │   └── consultora-chaining.md
+    ├── rrhh/
+    │   ├── conflicto-en-el-equipo.md
+    │   └── asistente-ofertas-empleo.md
+    ├── producto/
+    │   ├── brainstorming-de-producto.md
+    │   └── escenarios-de-prueba.md
+    ├── atencion-al-cliente/
+    │   └── resena-negativa.md
+    ├── clasificacion-y-extraccion/
+    │   ├── ironia-sarcasmo-proverbios.md
+    │   └── sentimiento-de-resenas.md
+    └── parametros/
+        └── keynote-con-parametros.md
+```
+
+Las secciones numeradas se leen en orden; cada una tiene un `README.md` con su índice. Los ejemplos se organizan por dominio y enlazan a la sección de la guía que explica cada técnica.
+
 ## Por dónde empezar
 
 **Si tienes una hora:**
