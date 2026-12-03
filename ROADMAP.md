@@ -4,7 +4,15 @@
 
 Primera versión a partir de las diapositivas del curso de IA generativa (bloque de Prompt Engineering) y de los ejemplos de clase, enriquecida con material sobre jerarquía de instrucciones, delimitadores, salida estructurada, reflection, meta-prompting y modelos razonadores.
 
-## 0.3 (actual)
+## 0.4 (actual)
+
+- Página de entrada [Dónde estamos en 2026](donde-estamos-2026.md).
+- Ejemplos de [agentes](ejemplos/agentes/encargo-a-un-agente.md): encargo, descripción de herramientas, podar un AGENTS.md, escribir una skill y delegar en un subagente.
+- Ejemplos de [contexto](ejemplos/contexto/resumen-de-traspaso.md): resumen de traspaso, seleccionar y ordenar el contexto, y qué debe recordar un asistente.
+- Notebooks de un [agente con herramientas](notebooks/05-agente-con-herramientas.ipynb) y de [contexto seleccionado](notebooks/06-contexto-seleccionado.ipynb).
+- Licencia CC BY 4.0.
+
+## 0.3
 
 - [Notebooks](notebooks/README.md) ejecutables: salida estructurada con validación y reintentos, encadenamiento con comprobaciones, evaluación con modelo juez y su calibración, y RAG sencillo con citas. Salidas guardadas con `gpt-5.4-mini`, publicados en la web y con botón para abrirlos en Colab.
 - [Edición en PDF](https://aelena.com/prompt-eng/descargas/prompt-engineering.pdf), generada con Pandoc y Typst en el mismo workflow que la web.
@@ -24,7 +32,7 @@ Primera versión a partir de las diapositivas del curso de IA generativa (bloque
 ### Ejemplos
 
 - Más dominios: educación, sector público, sanidad, ingeniería, programación.
-- Ejemplos para la sección avanzada: encargo a un agente, descripción de herramientas, prompt de imagen, extracción de documentos escaneados.
+- Ejemplos para la sección avanzada que faltan: prompt de imagen, extracción de documentos escaneados.
 - Resultados de ejemplo con modelos actuales para los ejemplos que solo tienen resultados de 2024.
 
 ### Edición bilingüe

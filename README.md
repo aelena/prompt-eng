@@ -8,6 +8,8 @@
 
 > Prompt engineering es el arte de comunicarse con un modelo de lenguaje generativo.
 
+**¿Vienes con prisa o desde 2024?** Empieza por [Dónde estamos en 2026](donde-estamos-2026.md): qué ha cambiado, qué sigue igual y por dónde empezar según lo que hagas.
+
 También se puede leer como web, con buscador: <https://aelena.com/prompt-eng/>, y descargar en [PDF](https://aelena.com/prompt-eng/descargas/prompt-engineering.pdf) para leerla sin conexión o imprimirla.
 
 Esta guía nace del material de un curso de IA generativa y lo amplía con lo que hoy se considera buena práctica para trabajar con modelos de lenguaje, tanto desde un chat (ChatGPT, Claude, Gemini, Mistral...) como desde una API.
@@ -73,11 +75,11 @@ No hace falta saber programar para seguir casi toda la guía.
 
 ### [Ejemplos](ejemplos/README.md)
 
-Cuarenta y cuatro prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
+Cincuenta y dos prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación, agentes, contexto y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
 
 ### [Notebooks](notebooks/README.md)
 
-Cuatro ejemplos ejecutables en Python, con las respuestas guardadas para leerlos sin ejecutar nada y un botón para abrirlos en Colab: [salida estructurada con validación y reintentos](notebooks/01-salida-estructurada.ipynb), [una cadena de tres pasos con comprobaciones](notebooks/02-encadenamiento.ipynb), [evaluar dos versiones de un prompt con un modelo como juez](notebooks/03-evaluacion.ipynb) y [RAG sencillo con citas](notebooks/04-rag-sencillo.ipynb). Para ejecutarlos hace falta una clave propia de un proveedor compatible con la API de OpenAI o un modelo local con Ollama, gratis. Ver [coste y clave](notebooks/README.md#coste-y-clave).
+Seis ejemplos ejecutables en Python, con las respuestas guardadas para leerlos sin ejecutar nada y un botón para abrirlos en Colab: [salida estructurada con validación y reintentos](notebooks/01-salida-estructurada.ipynb), [una cadena de tres pasos con comprobaciones](notebooks/02-encadenamiento.ipynb), [evaluar dos versiones de un prompt con un modelo como juez](notebooks/03-evaluacion.ipynb), [RAG sencillo con citas](notebooks/04-rag-sencillo.ipynb), [un agente mínimo con herramientas](notebooks/05-agente-con-herramientas.ipynb) y [todo el contexto o el contexto justo](notebooks/06-contexto-seleccionado.ipynb). Para ejecutarlos hace falta una clave propia de un proveedor compatible con la API de OpenAI o un modelo local con Ollama, gratis. Ver [coste y clave](notebooks/README.md#coste-y-clave).
 
 ### [Referencias](referencias.md)
 
@@ -88,6 +90,7 @@ Guías oficiales de OpenAI, Anthropic y Google, cursos, artículos de referencia
 ```text
 prompt-eng/
 ├── README.md
+├── donde-estamos-2026.md                   Qué ha cambiado y por dónde empezar
 ├── LICENSE                                 CC BY 4.0
 ├── ROADMAP.md                              Hoja de ruta y pendientes
 ├── referencias.md                          Guías, artículos y herramientas
@@ -151,7 +154,9 @@ prompt-eng/
 │   ├── 01-salida-estructurada.ipynb
 │   ├── 02-encadenamiento.ipynb
 │   ├── 03-evaluacion.ipynb
-│   └── 04-rag-sencillo.ipynb
+│   ├── 04-rag-sencillo.ipynb
+│   ├── 05-agente-con-herramientas.ipynb
+│   └── 06-contexto-seleccionado.ipynb
 │
 └── ejemplos/
     ├── README.md                           Índice de ejemplos
@@ -211,6 +216,16 @@ prompt-eng/
     │   ├── extractor-de-contactos.md
     │   ├── ironia-sarcasmo-proverbios.md
     │   └── sentimiento-de-resenas.md
+    ├── agentes/
+    │   ├── agents-md-podado.md
+    │   ├── delegar-en-un-subagente.md
+    │   ├── describir-herramientas.md
+    │   ├── encargo-a-un-agente.md
+    │   └── escribir-una-skill.md
+    ├── contexto/
+    │   ├── memoria-a-largo-plazo.md
+    │   ├── resumen-de-traspaso.md
+    │   └── seleccionar-y-ordenar-contexto.md
     └── parametros/
         └── keynote-con-parametros.md
 ```
@@ -229,6 +244,8 @@ Las secciones numeradas se leen en orden; cada una tiene un `README.md` con su �
 
 **Si programas:** abre los [notebooks](notebooks/README.md) en Colab y cambia los prompts para ver qué pasa.
 
+**Si trabajas con agentes:** [agentes y herramientas](06-avanzado/03-agentes-y-herramientas.md), los ejemplos de [agentes](ejemplos/agentes/encargo-a-un-agente.md) y [contexto](ejemplos/contexto/resumen-de-traspaso.md), y el [notebook del agente](notebooks/05-agente-con-herramientas.ipynb).
+
 **Si buscas un prompt para algo concreto:** ve directamente a [Ejemplos](ejemplos/README.md) y a [Frameworks](03-patrones/01-frameworks.md).
 
 ## Cómo usar los ejemplos
@@ -239,7 +256,7 @@ Prueba el mismo prompt en dos o tres modelos distintos y guarda las respuestas. 
 
 ## Estado
 
-Versión 0.3. Guía completa en castellano, con una sección avanzada sobre modelos razonadores, context engineering, agentes, evaluación y modelos multimodales, y cuatro notebooks ejecutables. También en PDF. Próximos pasos: más dominios y edición en inglés. Ver la [hoja de ruta](ROADMAP.md).
+Versión 0.4. Guía completa en castellano, con una sección avanzada sobre modelos razonadores, context engineering, agentes, evaluación y modelos multimodales, ejemplos prácticos de agentes y de contexto, y seis notebooks ejecutables. También en PDF. Próximos pasos: más dominios y edición en inglés. Ver la [hoja de ruta](ROADMAP.md).
 
 ## Skill para agentes
 

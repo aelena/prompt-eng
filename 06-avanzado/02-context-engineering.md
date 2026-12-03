@@ -82,7 +82,7 @@ Cuando una conversación o una tarea crece, hay tres estrategias, de menos a má
 - las preferencias del usuario descubiertas por el camino;
 - lo que queda pendiente y las preguntas abiertas.
 
-Y descarta los intentos fallidos, salvo la lección que dejaron ("probamos X y no funcionó porque...").
+Y descarta los intentos fallidos, salvo la lección que dejaron ("probamos X y no funcionó porque..."). Ver el prompt completo en [resumen de traspaso](../ejemplos/contexto/resumen-de-traspaso.md).
 
 **Compactación automática.** Muchos asistentes y agentes resumen solos el historial cuando se acerca al límite. Es cómodo, pero el resumen lo decide el sistema y puede perder un detalle importante. Lo que no puede perderse, déjalo fuera de la conversación: en las instrucciones del proyecto, en un documento o en un fichero de notas.
 
@@ -100,7 +100,7 @@ Los asistentes actuales ofrecen varios sitios donde guardar contexto. Cada uno t
 | Instrucciones del proyecto o del asistente | Lo que vale para todas las conversaciones de un tema | Contexto de la empresa, formato de los informes, glosario |
 | Ficheros del proyecto | Documentación de referencia estable | Manual de estilo, catálogo de productos |
 | Instrucciones personales | Lo que vale para todo lo que haces | Idioma, tono, tu función (ver [instrucciones personalizadas](../05-practica/03-instrucciones-personalizadas.md)) |
-| Memoria | Lo que el asistente aprende de ti con el uso | Revísala: lo que guarda solo, lo guarda sin que lo veas |
+| Memoria | Lo que el asistente aprende de ti con el uso | Revísala: lo que guarda solo, lo guarda sin que lo veas (ver [qué debe recordar un asistente](../ejemplos/contexto/memoria-a-largo-plazo.md)) |
 | Ficheros de instrucciones de agente | Convenciones del proyecto para un agente de código | AGENTS.md, CLAUDE.md (ver [agentes](03-agentes-y-herramientas.md)) |
 
 Una regla útil: si te encuentras repitiendo lo mismo al principio de cada conversación, va en las instrucciones del proyecto. Si solo vale para hoy, va en el mensaje.
@@ -110,6 +110,8 @@ Una regla útil: si te encuentras repitiendo lo mismo al principio de cada conve
 - **Lo estable arriba y lo variable abajo.** Instrucciones, después documentos de referencia, después los datos de esta petición, y la pregunta al final. Además de ayudar al modelo, permite aprovechar la caché de prompts de las APIs: la parte inicial que no cambia se procesa una sola vez y sale más barata y más rápida.
 - **Con documentos largos, la pregunta al final**, después de los documentos, y no al principio.
 - **Cada pieza delimitada y con su origen**: `<documento origen="...">`, `<resultado_busqueda>`, `<historial>`. El modelo distingue mejor qué es instrucción y qué es dato, y es una defensa básica contra instrucciones escondidas en documentos (ver [seguridad](../04-riesgos/02-seguridad.md)).
+
+Ver la diferencia medida, en aciertos y en tokens, en el [notebook de contexto seleccionado](../notebooks/06-contexto-seleccionado.ipynb), y la versión para un chat en [seleccionar y ordenar el contexto](../ejemplos/contexto/seleccionar-y-ordenar-contexto.md).
 
 ## Lista de comprobación
 

@@ -168,6 +168,7 @@ def introduccion() -> str:
 
 def main() -> int:
     libro = Libro()
+    libro.anadir(RAIZ / "donde-estamos-2026.md", 0)
     for seccion in SECCIONES:
         carpeta = RAIZ / seccion
         libro.anadir(carpeta / "README.md", 0)

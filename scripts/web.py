@@ -23,7 +23,7 @@ DOCS = RAIZ / "docs"
 CONFIG = RAIZ / "mkdocs.gen.yml"
 
 SECCIONES = ["01-fundamentos", "02-tecnicas", "03-patrones", "04-riesgos", "05-practica", "06-avanzado"]
-FICHEROS_RAIZ = ["README.md", "referencias.md", "ROADMAP.md"]
+FICHEROS_RAIZ = ["README.md", "donde-estamos-2026.md", "referencias.md", "ROADMAP.md"]
 
 # Nombre visible y orden de los dominios de ejemplos. Un dominio nuevo que no
 # esté aquí aparece al final con el nombre de su carpeta.
@@ -40,6 +40,8 @@ DOMINIOS = {
     "atencion-al-cliente": "Atención al cliente",
     "datos-y-it": "Datos e IT",
     "clasificacion-y-extraccion": "Clasificación y extracción",
+    "agentes": "Agentes",
+    "contexto": "Contexto",
     "parametros": "Parámetros",
 }
 
@@ -95,7 +97,7 @@ def copiar() -> None:
 
 
 def navegacion() -> list[str]:
-    nav = ["nav:", entrada(RAIZ / "README.md", 2)]
+    nav = ["nav:", entrada(RAIZ / "README.md", 2), entrada(RAIZ / "donde-estamos-2026.md", 2)]
 
     for seccion in SECCIONES:
         carpeta = RAIZ / seccion

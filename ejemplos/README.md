@@ -4,6 +4,8 @@ Prompts completos, organizados por dominio, listos para copiar y probar. Casi to
 
 Cada ejemplo sigue la misma estructura: objetivo, prompts, qué observar y variaciones. En la cabecera se indican las técnicas que usa, el nivel y la sección de la guía que lo explica.
 
+La mayoría se probaron en 2024, sobre todo con GPT-4o; con modelos actuales los resultados serán distintos, normalmente mejores, pero las técnicas siguen valiendo. Los de agentes y contexto son de finales de 2026.
+
 ## Índice
 
 ### Redacción
@@ -108,6 +110,24 @@ Cada ejemplo sigue la misma estructura: objetivo, prompts, qué observar y varia
 | [Ironía, sarcasmo y proverbios](clasificacion-y-extraccion/ironia-sarcasmo-proverbios.md) | Few-shot, batch | Inicial |
 | [Sentimiento de reseñas](clasificacion-y-extraccion/sentimiento-de-resenas.md) | Self-consistency, salida JSON | Intermedio |
 | [Extractor de contactos defensivo](clasificacion-y-extraccion/extractor-de-contactos.md) | Prompt defensivo, formato estable ante errores | Avanzado |
+
+### Agentes
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Encargar una tarea a un agente](agentes/encargo-a-un-agente.md) | Objetivo, criterio de terminado, límites, informe | Intermedio |
+| [Podar un AGENTS.md](agentes/agents-md-podado.md) | Instrucciones de proyecto, revisión con el modelo | Intermedio |
+| [Describir herramientas para un agente](agentes/describir-herramientas.md) | Descripciones, errores que explican, lo irreversible | Avanzado |
+| [Escribir una skill](agentes/escribir-una-skill.md) | Descripción que activa, referencias a demanda | Avanzado |
+| [Delegar en un subagente](agentes/delegar-en-un-subagente.md) | Contexto mínimo suficiente, formato de vuelta | Avanzado |
+
+### Contexto
+
+| Ejemplo | Técnicas | Nivel |
+|---|---|---|
+| [Resumen de traspaso](contexto/resumen-de-traspaso.md) | Compactar, notas fuera de la conversación | Intermedio |
+| [Seleccionar y ordenar el contexto](contexto/seleccionar-y-ordenar-contexto.md) | Contexto mínimo, metadatos, orden | Intermedio |
+| [Qué debe recordar un asistente](contexto/memoria-a-largo-plazo.md) | Memoria, criterios de estabilidad, privacidad | Avanzado |
 
 ### Parámetros
 

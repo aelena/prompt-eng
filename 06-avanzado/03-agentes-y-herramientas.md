@@ -27,7 +27,7 @@ Delegar una tarea a un agente se parece más a encargar un trabajo a un compañe
 | Cuándo preguntar | "Si hace falta una dependencia nueva, pregunta antes de instalarla" |
 | Qué contar al final | "Resume qué ficheros has cambiado, cómo lo has probado y qué no has podido comprobar" |
 
-Ver un ejemplo completo en [instrucciones para un agente de código](../ejemplos/datos-y-it/instrucciones-para-agente-de-codigo.md).
+Ver el mismo encargo escrito de tres formas en [encargar una tarea a un agente](../ejemplos/agentes/encargo-a-un-agente.md), y cómo encargar a otro agente en [delegar en un subagente](../ejemplos/agentes/delegar-en-un-subagente.md).
 
 ## Instrucciones de sistema para un agente
 
@@ -73,6 +73,8 @@ Una buena descripción dice qué hace, qué devuelve, cuándo usarla, cuándo no
 - **Resultados recortados.** Una herramienta que devuelve 5.000 líneas llena el contexto. Devuelve lo útil y permite pedir más (paginación, filtros).
 - **Errores que expliquen.** "Error 400" no ayuda; "la fecha debe tener formato AAAA-MM-DD; has enviado 03/12/2026" permite al agente corregirse solo.
 
+Ver tres herramientas con su descripción floja y buena en [describir herramientas](../ejemplos/agentes/describir-herramientas.md), y el efecto en un agente real en el [notebook del agente con herramientas](../notebooks/05-agente-con-herramientas.ipynb).
+
 MCP (*Model Context Protocol*) es el estándar más extendido para conectar herramientas y fuentes de datos a los agentes: se escribe un servidor MCP una vez y cualquier cliente compatible puede usarlo. Lo dicho sobre las descripciones vale igual para las herramientas de un servidor MCP.
 
 ## Ficheros de instrucciones del proyecto
@@ -92,7 +94,7 @@ Qué no poner:
 - Explicaciones largas o documentación general: enlázala y que la lea cuando la necesite.
 - Instrucciones que ya no son ciertas. Un fichero desfasado es peor que ninguno: el agente lo seguirá igual.
 
-Revísalo cuando cambie el proyecto, igual que revisarías la documentación.
+Revísalo cuando cambie el proyecto, igual que revisarías la documentación. Ver un fichero de ejemplo en [instrucciones para un agente de código](../ejemplos/datos-y-it/instrucciones-para-agente-de-codigo.md) y cómo recortar uno que ha crecido en [podar un AGENTS.md](../ejemplos/agentes/agents-md-podado.md).
 
 ## Skills
 
@@ -100,7 +102,7 @@ Una *skill* es un paquete de instrucciones para un tipo de tarea, que el agente 
 
 La clave está en la **descripción**: el agente ve solo los nombres y las descripciones de todas las skills disponibles, y carga el resto cuando una descripción encaja con la tarea. Así puede tener decenas de skills sin llenar el contexto. Escribe la descripción pensando en cuándo debe activarse: qué pide el usuario, con qué palabras.
 
-Esta guía tiene su propia skill: [skill para agentes](../skill/prompt-engineering/SKILL.md).
+Esta guía tiene su propia skill: [skill para agentes](../skill/prompt-engineering/SKILL.md). Para escribir una, ver [escribir una skill](../ejemplos/agentes/escribir-una-skill.md).
 
 ## Seguridad
 
