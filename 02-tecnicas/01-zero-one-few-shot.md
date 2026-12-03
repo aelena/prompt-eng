@@ -119,6 +119,147 @@ Clasifica la siguiente reseña siguiendo el mismo criterio. Responde solo con la
 <entrada>{reseña}</entrada>
 ```
 
+## ¿Cuántos ejemplos?
+
+Importa más que los ejemplos sean variados que el número. Como orientación:
+
+| Tarea | Ejemplos | Comentario |
+|---|---|---|
+| Clasificación sencilla | 2 o 3 | Al menos uno por categoría |
+| Formato complejo | 3 a 5 | Que se vean las variantes del formato |
+| Estilo o tono con matices | 4 a 6 | Que cubran todo el abanico, no solo el caso típico |
+| Casos raros | 1 o 2 | Además de los normales, no en lugar de ellos |
+
+Si con seis ejemplos el modelo sigue sin entender el patrón, el problema rara vez se arregla con el séptimo: revisa si la instrucción es clara o si los ejemplos se contradicen.
+
+## Ejemplos variados frente a ejemplos repetidos
+
+Compara estos dos juegos de ejemplos para clasificar reseñas:
+
+| Juego pobre | Juego útil |
+|---|---|
+| "Buen producto" → positiva | "Ha superado lo que esperaba" → positiva |
+| "Buen servicio" → positiva | "Llegó roto" → negativa |
+| "Buen precio" → positiva | "Cumple, sin más" → neutra |
+| | "Muy buena calidad, pero carísimo" → mixta |
+
+El juego pobre enseña una sola cosa: que "buen" significa positiva. El modelo aprenderá esa palabra, no el criterio. El útil marca las fronteras entre categorías e incluye el caso difícil (la reseña mixta), que es donde se equivocaría sin ejemplos.
+
+## Ejemplos contrastivos: lo que sí y lo que no
+
+A veces enseña más un ejemplo de lo que **no** quieres, junto al bueno. Es especialmente útil para juicios de estilo y calidad, donde la diferencia es difícil de describir con palabras.
+
+```text
+Escribe asuntos de correo claros y breves. Fíjate en la diferencia entre los buenos y los malos:
+
+Bueno: Informe del tercer trimestre listo para revisar
+Malo:  Oye, ya tengo lo del informe que hablamos
+
+Bueno: Aprobar vacaciones antes del viernes
+Malo:  Necesito que hagas una cosa, léelo porfa
+
+Bueno: Reunión de seguimiento movida al jueves a las 16:00
+Malo:  ¡¡¡Cambio de planes!!!
+
+Escribe el asunto para este correo: pido a mi responsable que revise el borrador de una
+propuesta comercial antes del martes.
+```
+
+Otro caso típico: mensajes de error en una aplicación.
+
+```text
+Reescribe mensajes de error para usuarios no técnicos.
+
+Bueno: No hemos podido guardar los cambios. Revisa tu conexión y vuelve a intentarlo.
+Malo:  Error 500: Internal Server Error
+
+Bueno: La fecha de fin no puede ser anterior a la de inicio.
+Malo:  Validación fallida en el campo fecha_fin
+
+Bueno: El archivo pesa más de 10 MB. Prueba a comprimirlo o a subir uno más pequeño.
+Malo:  Archivo inválido
+
+Mensaje a reescribir: "Token expirado. Reautenticación requerida."
+```
+
+Dos cuidados:
+
+- Que haya **más ejemplos buenos que malos**, y que el malo vaya siempre emparejado con su versión buena. Un ejemplo malo suelto también se puede imitar.
+- Que el malo sea **un error realista**, el que el modelo cometería de verdad. Un ejemplo malo exagerado no enseña nada.
+
+## Ejemplos de casos raros
+
+Un prompt que funciona con los casos normales puede fallar con el primer dato real que no encaje. Si sabes cuáles son los casos raros de tu tarea, mete uno o dos entre los ejemplos.
+
+Separar nombres y apellidos es buen ejemplo: los nombres españoles tienen dos apellidos, nombres compuestos, partículas y tratamientos.
+
+```text
+Separa el nombre completo en sus partes. Devuelve solo el JSON.
+
+Entrada: Lucía Gómez Ruiz
+Salida: {"tratamiento": null, "nombre": "Lucía", "apellido1": "Gómez", "apellido2": "Ruiz"}
+
+Entrada: María del Carmen Fernández de la Fuente
+Salida: {"tratamiento": null, "nombre": "María del Carmen", "apellido1": "Fernández de la Fuente", "apellido2": null}
+
+Entrada: Dra. Ana Belén Ortiz-Sanz
+Salida: {"tratamiento": "Dra.", "nombre": "Ana Belén", "apellido1": "Ortiz-Sanz", "apellido2": null}
+
+Entrada: John Smith
+Salida: {"tratamiento": null, "nombre": "John", "apellido1": "Smith", "apellido2": null}
+
+Entrada: {nombre_completo}
+Salida:
+```
+
+El segundo ejemplo muestra además una decisión que hay que tomar a propósito: "Fernández de la Fuente" puede ser un apellido compuesto o dos apellidos. Si tu caso no admite ambigüedad, dilo en la instrucción; si la admite, añade un campo `"dudoso": true` y revísalo a mano.
+
+Lo mismo con datos poco precisos. Al extraer citas de mensajes:
+
+```text
+Extrae la cita del mensaje.
+
+Mensaje: "Nos vemos mañana a las 15:00 en la sala B para el presupuesto."
+Cita: {"fecha": "relativa: mañana", "hora": "15:00", "lugar": "sala B", "tema": "presupuesto"}
+
+Mensaje: "¿Hablamos el lunes a primera hora? Te paso el enlace de Teams."
+Cita: {"fecha": "relativa: lunes", "hora": "aprox. primera hora", "lugar": "Teams", "tema": null}
+
+Mensaje: "A ver si quedamos un día de estos para lo de la feria."
+Cita: {"fecha": null, "hora": null, "lugar": null, "tema": "feria"}
+
+Mensaje: {mensaje}
+Cita:
+```
+
+Sin el segundo y el tercer ejemplo, el modelo tiende a convertir "a primera hora" en "09:00" y "un día de estos" en una fecha concreta. Los ejemplos le enseñan a no inventar precisión que el texto no tiene.
+
+## Ejemplos con razonamiento
+
+Puedes mostrar no solo la respuesta, sino cómo se llega a ella. Sirve para tareas de criterio, en las que el porqué importa tanto como la etiqueta:
+
+```text
+Clasifica la prioridad de la incidencia y explica brevemente por qué.
+
+Incidencia: "No puedo descargar la factura de marzo, la necesito para la declaración del viernes."
+Razonamiento: Afecta a un solo usuario y hay alternativa (enviársela por correo), pero tiene un
+plazo cercano.
+Prioridad: MEDIA
+
+Incidencia: "Desde esta mañana ningún comercial puede entrar en el CRM."
+Razonamiento: Afecta a todo un equipo, bloquea el trabajo y no hay alternativa.
+Prioridad: CRÍTICA
+
+Incidencia: "Sería útil poder exportar el informe en Excel."
+Razonamiento: Es una petición de mejora; no bloquea nada.
+Prioridad: BAJA
+
+Incidencia: {incidencia}
+Razonamiento:
+```
+
+Con modelos pequeños o locales, este formato mejora mucho la consistencia. Con modelos razonadores, la parte de razonamiento de los ejemplos aporta menos (ya razonan por su cuenta), pero sigue sirviendo para que la explicación sea breve y auditable.
+
 ## Cuándo no usar few-shot
 
 - En tareas de conocimiento general o sin formato especial: complicas el prompt y tardas más en escribirlo sin ganar nada.

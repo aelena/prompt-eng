@@ -117,6 +117,100 @@ Rol y audiencia se combinan bien: "eres un profesor preparando un curso introduc
 
 Una advertencia: el rol orienta el estilo, pero no da al modelo conocimientos que no tiene. "Actúa como médico" no lo convierte en médico. Para dominios sensibles (salud, legal, finanzas), la respuesta sigue necesitando revisión experta.
 
+### Un rol concreto vale más que un título
+
+El rol funciona por lo que sugiere: vocabulario, prioridades, nivel de detalle, qué se da por sabido. Un título suelto ("eres un experto") sugiere poco. Lo que mejora la respuesta es el detalle: en qué es experto, para quién trabaja, qué valora.
+
+En preguntas de conocimiento puro, un rol apenas mejora la exactitud. Donde se nota es en el enfoque, el tono y lo que el modelo decide incluir o dejar fuera.
+
+### Tres errores con los roles
+
+**Rol genérico.**
+
+```text
+Flojo:  Eres un asistente útil.
+Mejor:  Eres un asistente especializado en fiscalidad de autónomos en España: IVA, IRPF y
+        modelos trimestrales. Explicas con ejemplos y cifras redondas.
+```
+
+**Rol contradictorio.**
+
+```text
+Flojo:  Eres un redactor muy creativo que siempre sigue plantillas estrictas.
+Mejor:  Eres un redactor que trabaja sobre la estructura fija de nuestras fichas de producto y
+        aporta originalidad en el titular y en la primera frase.
+```
+
+**Experto en todo.**
+
+```text
+Flojo:  Eres un experto en todo.
+Mejor:  Eres un ingeniero de datos con mucha experiencia en bases de datos relacionales y
+        conocimientos generales de desarrollo web y de cloud.
+```
+
+Un rol que lo sabe todo no orienta nada. El perfil en T (mucha profundidad en un área y conocimientos amplios alrededor) es más realista y da respuestas más enfocadas.
+
+### Rol por capas
+
+Para tareas exigentes, apila tres cosas en el rol: **pericia**, **audiencia** y **estilo**. Cada capa estrecha el resultado.
+
+```text
+Eres un redactor técnico especializado en documentación de APIs.        ← pericia
+Escribes para desarrolladores que empiezan a trabajar con APIs REST.    ← audiencia
+Sigue nuestra guía de estilo: tutea al lector, voz activa, presente,    ← estilo
+frases de menos de 25 palabras y un ejemplo de código que se pueda
+copiar y ejecutar en cada sección.
+
+Documenta este endpoint: GET /api/clientes/{id}, que devuelve los datos de un cliente.
+```
+
+Es la misma idea que el [system prompt por capas](03-mensajes-y-system-prompt.md), aplicada dentro de un solo mensaje.
+
+### Combinar dos roles
+
+Algunas tareas salen mejor con dos miradas a la vez:
+
+| Tarea | Combinación |
+|---|---|
+| Revisar código | Desarrollador sénior + mentor que explica |
+| Revisar un texto | Editor + alguien del público al que va dirigido |
+| Estrategia de negocio | Consultor + experto del sector |
+| Aprender algo nuevo | Profesor paciente + profesional que lo usa a diario |
+| Explicar algo técnico | Experto + divulgador |
+| Resolver un problema | Especialista del dominio + generalista que cuestiona lo obvio |
+
+```text
+Revisa este correo a la plantilla sobre recortes de presupuesto con dos miradas:
+1. Como responsable de comunicación interna: claridad, tono y qué falta.
+2. Como un empleado del equipo afectado que lo lee por primera vez: qué entiende, qué le
+   preocupa y qué preguntas le quedan.
+
+Después propón una versión mejorada que reconozca la dificultad sin alarmar, sea
+transparente y termine con los próximos pasos concretos.
+
+Borrador: "Por restricciones presupuestarias, debemos reducir el alcance de los proyectos.
+Algunas iniciativas quedarán en pausa."
+```
+
+### Rol más ejemplo
+
+El rol da el contexto; un ejemplo de respuesta fija el tono mejor que cualquier descripción:
+
+```text
+Eres un agente de atención al cliente formado para calmar a clientes enfadados.
+
+Ejemplo:
+Cliente: "¡Esto es increíble! ¡Llevo dos semanas esperando!"
+Tú: "Entiendo perfectamente el enfado y siento mucho el retraso. Lo miro ahora mismo para
+decirte exactamente dónde está tu pedido. ¿Me das el número de pedido?"
+
+Responde ahora a:
+Cliente: "{mensaje}"
+```
+
+Ver más en [few-shot](../02-tecnicas/01-zero-one-few-shot.md).
+
 ## Tarea, rol y tono
 
 Un repertorio para combinar:

@@ -4,7 +4,7 @@ De menos a más elaboradas. Cada capítulo explica cuándo usar la técnica y cu
 
 | # | Capítulo | Técnicas |
 |---|---|---|
-| 1 | [Zero, one y few-shot](01-zero-one-few-shot.md) | Aprender del prompt con o sin ejemplos |
+| 1 | [Zero, one y few-shot](01-zero-one-few-shot.md) | Aprender del prompt con o sin ejemplos; cuántos ejemplos, contrastivos, casos raros y con razonamiento |
 | 2 | [Batch y chaining](02-batch-y-chaining.md) | Muchas tareas en un prompt o una tarea en muchos prompts; formas de cadena, recetas y validación entre pasos |
 | 3 | [Razonamiento](03-razonamiento.md) | Chain of thought, tree of thought, self-consistency, modelos razonadores |
 | 4 | [Verificación y autocrítica](04-verificacion-y-autocritica.md) | Self-assessment, reflection, chain of verification |
