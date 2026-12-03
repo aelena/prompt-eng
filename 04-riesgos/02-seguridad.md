@@ -58,6 +58,8 @@ Algunos enfoques habituales:
 
 Si construyes un asistente o un GPT, dedica un rato a intentar romperlo tú mismo: pide que ignore sus instrucciones, que revele su prompt, que hable de algo fuera de ámbito, pega un documento con instrucciones escondidas.
 
+Para el tratamiento de entradas inesperadas en general, no solo maliciosas, ver [casos límite y prompts defensivos](04-casos-limite.md).
+
 ## Lecturas
 
 - OWASP Top 10 for LLM Applications: la inyección de prompts ocupa el primer puesto.

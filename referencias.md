@@ -15,6 +15,7 @@
 - Coursera, *Prompt Engineering for ChatGPT* (Vanderbilt): <https://www.coursera.org/learn/prompt-engineering>
 - Hostinger, tutorial de prompt engineering en castellano: <https://www.hostinger.es/tutoriales/prompt-engineering>
 - Alan Sastre, *Prompt Engineering para Developers con LangSmith* (notebooks en castellano): <https://github.com/alansastre/genai-prompt-engineering>
+- Fatih Kadir Akın, *The Prompting Book* (2026): <https://prompts.chat/book>. Fuente del capítulo de casos límite, adaptado.
 - Colección de system prompts: <https://github.com/mustvlad/ChatGPT-System-Prompts>
 
 ## Artículos

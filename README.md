@@ -48,6 +48,7 @@ No hace falta saber programar para seguir casi toda la guía.
 1. [Alucinaciones](04-riesgos/01-alucinaciones.md)
 2. [Seguridad](04-riesgos/02-seguridad.md): prompt injection, leaking, jailbreak, red teaming
 3. [Antipatrones](04-riesgos/03-antipatrones.md)
+4. [Casos límite y prompts defensivos](04-riesgos/04-casos-limite.md): qué resuelve el prompt y qué el código
 
 ### [5. Práctica](05-practica/)
 
@@ -57,7 +58,7 @@ No hace falta saber programar para seguir casi toda la guía.
 
 ### [Ejemplos](ejemplos/)
 
-Cuarenta y un prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
+Cuarenta y dos prompts completos organizados por dominio (redacción, marketing, ventas, finanzas, legal, estrategia, operaciones, RR. HH., producto, atención al cliente, datos e IT, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
 
 ### [Referencias](referencias.md)
 
@@ -100,7 +101,8 @@ prompt-eng/
 │   ├── README.md
 │   ├── 01-alucinaciones.md
 │   ├── 02-seguridad.md
-│   └── 03-antipatrones.md
+│   ├── 03-antipatrones.md
+│   └── 04-casos-limite.md
 │
 ├── 05-practica/
 │   ├── README.md
@@ -161,6 +163,7 @@ prompt-eng/
     │   ├── consulta-sql.md
     │   └── instrucciones-para-agente-de-codigo.md
     ├── clasificacion-y-extraccion/
+    │   ├── extractor-de-contactos.md
     │   ├── ironia-sarcasmo-proverbios.md
     │   └── sentimiento-de-resenas.md
     └── parametros/

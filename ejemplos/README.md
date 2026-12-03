@@ -105,6 +105,7 @@ Cada ejemplo sigue la misma estructura: objetivo, prompts, qué observar y varia
 |---|---|---|
 | [Ironía, sarcasmo y proverbios](clasificacion-y-extraccion/ironia-sarcasmo-proverbios.md) | Few-shot, batch | Inicial |
 | [Sentimiento de reseñas](clasificacion-y-extraccion/sentimiento-de-resenas.md) | Self-consistency, salida JSON | Intermedio |
+| [Extractor de contactos defensivo](clasificacion-y-extraccion/extractor-de-contactos.md) | Prompt defensivo, formato estable ante errores | Avanzado |
 
 ### Parámetros
 
