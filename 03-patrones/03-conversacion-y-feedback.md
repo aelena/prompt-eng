@@ -34,13 +34,22 @@ Las conversaciones largas acumulan ruido: intentos fallidos, correcciones, cambi
 
 Suele dar mejores resultados que seguir corrigiendo una conversación larga.
 
-## Si la respuesta no convence
+## Si la respuesta no convence: primero, lo barato
 
-Antes de reescribir el prompt entero, prueba lo barato:
+Cuando una respuesta no sirve, la tentación es reescribir el prompt entero. Antes, sube esta escalera de menos a más esfuerzo. Cada peldaño cuesta segundos y, además de arreglar, te dice algo sobre dónde está el problema:
 
-- Regenera: a veces la segunda respuesta es mejor sin cambiar nada.
-- Edita tu mensaje anterior en lugar de añadir correcciones encima.
-- Prueba en otro modelo.
+| Paso | Qué haces | Si funciona, significa que... |
+|---|---|---|
+| 1. Regenerar | Pides otra respuesta al mismo prompt | El prompt estaba bien; fue mala suerte del muestreo |
+| 2. Editar tu mensaje | Corriges el mensaje original en lugar de añadir "no, así no" debajo | El fallo era tu petición, y las correcciones acumuladas estaban estorbando |
+| 3. Conversación nueva | Empiezas de cero con el mismo prompt | La conversación arrastraba ruido de intentos anteriores |
+| 4. Otro modelo | Lanzas lo mismo en otro modelo, o en uno más capaz | La tarea pedía más capacidad, o ese modelo tiene un punto débil ahí |
+| 5. Cambiar el prompt | Solo ahora: diagnostica y cambia una cosa | El problema es del prompt (ver la tabla siguiente) |
+
+Dos consejos sobre esta escalera:
+
+- **Regenera dos o tres veces, no diez.** Si después de tres intentos el fallo se repite, no es mala suerte: es el prompt o el modelo.
+- **Si el prompt se va a reutilizar, no te quedes en el peldaño 1.** Que una regeneración salga bien no arregla el prompt: el fallo volverá en una de cada pocas ejecuciones. Para un prompt de un solo uso, en cambio, regenerar es a menudo la solución más rápida.
 
 Si el problema se repite, el fallo está en el prompt. Toca diagnosticar.
 
