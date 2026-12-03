@@ -14,6 +14,9 @@ site_dir: site
 theme:
   name: material
   language: es
+  font:
+    text: Inter
+    code: JetBrains Mono
   features:
     - navigation.indexes
     - navigation.sections
@@ -42,6 +45,9 @@ theme:
 plugins:
   - search:
       lang: es
+  # Descarga las fuentes y demás recursos externos al construir y los sirve desde
+  # la propia web: el navegador del lector no contacta con Google.
+  - privacy
 
 markdown_extensions:
   - admonition
