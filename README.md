@@ -1,5 +1,9 @@
 # Prompt Engineering
 
+<!-- badges-start -->
+[![Web](https://img.shields.io/github/actions/workflow/status/aelena/prompt-eng/web.yml?branch=main&label=web&style=flat)](https://github.com/aelena/prompt-eng/actions/workflows/web.yml) [![Leer online](https://img.shields.io/badge/leer%20online-aelena.com%2Fprompt--eng-526CFE?style=flat&logo=materialformkdocs&logoColor=white)](https://aelena.com/prompt-eng/) [![Skill](https://img.shields.io/badge/agent%20skill-SKILL.md-D97757?style=flat&logo=claude&logoColor=white)](skill/prompt-engineering/SKILL.md) [![Idioma](https://img.shields.io/badge/idioma-castellano-C60B1E?style=flat)](#convenciones) [![Último commit](https://img.shields.io/github/last-commit/aelena/prompt-eng?style=flat&label=%C3%BAltimo%20cambio)](https://github.com/aelena/prompt-eng/commits/main)
+<!-- badges-end -->
+
 **Guía práctica de prompt engineering en castellano: fundamentos, técnicas, patrones, riesgos y una colección de prompts de ejemplo listos para probar.**
 
 > Prompt engineering es el arte de comunicarse con un modelo de lenguaje generativo.
