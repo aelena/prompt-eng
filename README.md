@@ -1,0 +1,97 @@
+# Prompt Engineering
+
+**Guía práctica de prompt engineering en castellano: fundamentos, técnicas, patrones, riesgos y una colección de prompts de ejemplo listos para probar.**
+
+> Prompt engineering es el arte de comunicarse con un modelo de lenguaje generativo.
+
+Esta guía nace del material de un curso de IA generativa y lo amplía con lo que hoy se considera buena práctica para trabajar con modelos de lenguaje, tanto desde un chat (ChatGPT, Claude, Gemini, Mistral...) como desde una API.
+
+No hay trucos mágicos ni recetas que funcionen siempre. Escribir buenos prompts es un proceso iterativo de prueba y error, y los modelos cambian cada pocos meses: técnicas que eran imprescindibles dejan de serlo y aparecen otras. La guía intenta separar lo estable (claridad, contexto, ejemplos, estructura, verificación) de lo que depende del modelo concreto, y avisa cuando algo ha caducado.
+
+## Para quién
+
+- Profesionales de cualquier área que usan asistentes de IA a diario y quieren mejores resultados.
+- Formadores que necesitan material y ejercicios para un curso.
+- Desarrolladores que empiezan a integrar modelos de lenguaje en aplicaciones (las partes de salida estructurada, seguridad y versionado son para ellos).
+
+No hace falta saber programar para seguir casi toda la guía.
+
+## Contenido
+
+### [1. Fundamentos](01-fundamentos/)
+
+1. [Qué es el prompt engineering](01-fundamentos/01-que-es-prompt-engineering.md): definición, para qué sirve, tokens y ventana de contexto
+2. [Anatomía de un prompt](01-fundamentos/02-anatomia-de-un-prompt.md): tarea, contexto, datos, salida, ejemplos y restricciones
+3. [Roles de mensaje y system prompt](01-fundamentos/03-mensajes-y-system-prompt.md): system, user, assistant y jerarquía de instrucciones
+4. [Principios básicos](01-fundamentos/04-principios-basicos.md): especificidad, audiencia, rol, tono, cuantificar, dividir
+5. [Delimitadores y formato](01-fundamentos/05-delimitadores-y-formato.md): XML, Markdown, formato de salida, orden de las partes
+6. [Parámetros del modelo](01-fundamentos/06-parametros-del-modelo.md): temperature, top_p, penalizaciones, esfuerzo de razonamiento
+
+### [2. Técnicas](02-tecnicas/)
+
+1. [Zero, one y few-shot](02-tecnicas/01-zero-one-few-shot.md)
+2. [Batch y chaining](02-tecnicas/02-batch-y-chaining.md)
+3. [Razonamiento](02-tecnicas/03-razonamiento.md): chain of thought, tree of thought, self-consistency
+4. [Verificación y autocrítica](02-tecnicas/04-verificacion-y-autocritica.md): self-assessment, reflection, chain of verification
+5. [Salida estructurada](02-tecnicas/05-salida-estructurada.md)
+6. [Meta-prompting](02-tecnicas/06-meta-prompting.md)
+7. [Técnicas discutidas](02-tecnicas/07-tecnicas-discutidas.md): emotion prompting, cortesía y trucos que han caducado
+
+### [3. Patrones](03-patrones/)
+
+1. [Frameworks de prompting](03-patrones/01-frameworks.md): CLEAR, SWOT, PAR, AIDA, STAR
+2. [Patrones de interacción](03-patrones/02-patrones-de-interaccion.md)
+3. [Conversación y feedback](03-patrones/03-conversacion-y-feedback.md)
+
+### [4. Riesgos](04-riesgos/)
+
+1. [Alucinaciones](04-riesgos/01-alucinaciones.md)
+2. [Seguridad](04-riesgos/02-seguridad.md): prompt injection, leaking, jailbreak, red teaming
+3. [Antipatrones](04-riesgos/03-antipatrones.md)
+
+### [5. Práctica](05-practica/)
+
+1. [Tu biblioteca de prompts](05-practica/01-biblioteca-de-prompts.md)
+2. [Trabajar con documentos](05-practica/02-trabajar-con-documentos.md)
+3. [Instrucciones personalizadas](05-practica/03-instrucciones-personalizadas.md)
+
+### [Ejemplos](ejemplos/)
+
+Dieciséis prompts completos organizados por dominio (redacción, marketing, negocio, RR. HH., producto, atención al cliente, clasificación y parámetros), cada uno con variantes para comparar, qué observar y cómo seguir experimentando. Ver el [índice de ejemplos](ejemplos/README.md).
+
+### [Referencias](referencias.md)
+
+Guías oficiales de OpenAI, Anthropic y Google, cursos, artículos de referencia sobre cada técnica y herramientas.
+
+## Por dónde empezar
+
+**Si tienes una hora:**
+
+1. Lee [Anatomía de un prompt](01-fundamentos/02-anatomia-de-un-prompt.md) y lanza las cuatro variantes del ejemplo de *1984*.
+2. Haz los ejercicios de condicionar la respuesta y de audiencia de [Principios básicos](01-fundamentos/04-principios-basicos.md).
+3. Prueba el [few-shot de ironía y sarcasmo](ejemplos/clasificacion-y-extraccion/ironia-sarcasmo-proverbios.md).
+
+**Si vas a usarlo en serio:** recorre las cinco secciones en orden y, antes de trabajar con datos reales, lee [Riesgos](04-riesgos/).
+
+**Si buscas un prompt para algo concreto:** ve directamente a [Ejemplos](ejemplos/) y a [Frameworks](03-patrones/01-frameworks.md).
+
+## Cómo usar los ejemplos
+
+Cada prompt está en un bloque de código para copiar y pegar. Casi todos traen variantes pensadas para compararse entre sí: el valor está en ver cómo cambia la salida cuando cambia una sola cosa del prompt.
+
+Prueba el mismo prompt en dos o tres modelos distintos y guarda las respuestas. Es la forma más rápida de desarrollar intuición.
+
+## Estado
+
+Versión 0.1. Primera versión completa en castellano. Próximos pasos: edición en inglés, más ejemplos por dominio y una revisión a fondo del estado del arte (modelos razonadores, context engineering, evaluación de prompts, prompting para agentes). Ver la [hoja de ruta](ROADMAP.md).
+
+## Convenciones
+
+- Castellano de España, tuteo.
+- Sin rayas (em dash) en el texto.
+- Los prompts se dejan en el idioma en que se probaron o en el que funcionan mejor; algunos están en inglés a propósito.
+- Los resultados de ejemplo indican el modelo y el año con que se obtuvieron.
+
+## Autor
+
+Antonio Elena · [github.com/aelena](https://github.com/aelena)

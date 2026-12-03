@@ -1,0 +1,27 @@
+# Material de referencia propio (diapositivas del curso, ficheros pesados).
+# Se queda en disco y nunca entra en el control de versiones.
+_ref/
+
+# Caché local de graft, regenerable.
+/graft/
+
+# Ajustes locales de Claude Code.
+.claude/settings.local.json
+
+# Credenciales y entornos.
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Notas de sesión locales.
+_memoria.md
+memoria.md
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
